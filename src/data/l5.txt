@@ -1,0 +1,355 @@
+accent|억양, 말투|🗣️
+acorn|도토리|🌰
+adorable|사랑스러운|🥰
+aloud|소리 내어|📢
+amusement park|놀이공원|🎢
+anchor|닻|⚓
+apron|앞치마|🧑‍🍳
+arcade|오락실|🕹️
+arrival|도착|🛬
+attic|다락방|🏠
+avocado|아보카도|🥑
+axe|도끼|🪓
+backyard|뒷마당|🏡
+bacon|베이컨|🥓
+badge|배지|📛
+bald|대머리의|👨‍🦲
+bamboo|대나무|🎋
+banner|현수막|🚩
+barber|이발사|💈
+barn|헛간|🛖
+battery|배터리|🔋
+beak|부리|🐦
+beetle|딱정벌레|🪲
+berry|산딸기류 열매|🫐
+blink|눈을 깜빡이다|😉
+blueberry|블루베리|🫐
+bookmark|책갈피|🔖
+boot|부츠|👢
+bow tie|나비넥타이|🎀
+bracelet|팔찌|📿
+braid|땋은 머리|👧
+broccoli|브로콜리|🥦
+broom|빗자루|🧹
+buffalo|물소|🐃
+bulb|전구|💡
+butcher|정육점 주인|🔪
+cactus|선인장|🌵
+canoe|카누|🛶
+carnival|축제|🎠
+caterpillar|애벌레|🐛
+chalkboard|칠판|🧑‍🏫
+cherry blossom|벚꽃|🌸
+chew|씹다|😋
+chilly|쌀쌀한|🥶
+chopstick|젓가락 한 짝|🥢
+clam|조개|🦪
+claw|발톱, 집게발|🦀
+cloudless|구름 없는|☀️
+cobweb|거미줄|🕸️
+cone|원뿔, 콘|🍦
+cookbook|요리책|📕
+corn dog|핫도그(꼬치)|🌭
+costume|의상|🎭
+cradle|요람|👶
+crane|학, 기중기|🏗️
+crayfish|가재|🦞
+cricket|귀뚜라미|🦗
+crisp|바삭한|🥨
+crow|까마귀|🐦‍⬛
+cupcake|컵케이크|🧁
+dancing|춤|💃
+daisy|데이지|🌼
+dew|이슬|💧
+dice|주사위|🎲
+dough|반죽|🥖
+dove|비둘기|🕊️
+drawbridge|도개교|🌉
+drizzle|이슬비|🌦️
+dumpling|만두|🥟
+dustpan|쓰레받기|🧹
+eel|장어|🐍
+eggplant|가지|🍆
+elf|요정|🧝
+fawn|새끼 사슴|🦌
+ferry|여객선|⛴️
+fig|무화과|🍈
+firefly|반딧불이|✨
+flamingo|플라밍고|🦩
+flip|뒤집다|🔄
+flour|밀가루|🌾
+fluffy|푹신한|☁️
+foal|망아지|🐴
+foggy|안개 낀|🌫️
+footprint|발자국|👣
+freckle|주근깨|🙂
+frost|서리|❄️
+frown|찡그리다|☹️
+garlic|마늘|🧄
+gem|보석|💎
+giggle|킥킥 웃다|🤭
+ginger|생강|🫚
+goldfish|금붕어|🐠
+goose|거위|🪿
+gorilla|고릴라|🦍
+grasshopper|메뚜기|🦗
+grin|활짝 웃다|😁
+gum|껌|🍬
+hairpin|머리핀|📌
+hamster|햄스터|🐹
+hay|건초|🌾
+hedgehog|고슴도치|🦔
+hiccup|딸꾹질|😮
+hive|벌집|🐝
+hop|깡충 뛰다|🐇
+hose|호스|🧯
+hut|오두막|🛖
+icicle|고드름|🧊
+igloo|이글루|🧊
+jellyfish|해파리|🪼
+jet|제트기|✈️
+jigsaw|조각 그림|🧩
+juggle|저글링하다|🤹
+kettle|주전자|🫖
+kingdom|왕국|🏰
+ladybug|무당벌레|🐞
+lettuce|상추|🥬
+lid|뚜껑|🫙
+lime|라임|🍋‍🟩
+lizard|도마뱀|🦎
+llama|라마|🦙
+lollipop|막대사탕|🍭
+lunchbox|도시락|🍱
+mailman|우편배달부|📮
+maple|단풍나무|🍁
+marble|구슬, 대리석|🔮
+mermaid|인어|🧜‍♀️
+microphone|마이크|🎤
+mole|두더지|🦫
+moose|무스(큰 사슴)|🫎
+moth|나방|🦋
+muffin|머핀|🧁
+mustache|콧수염|🥸
+nail|손톱, 못|💅
+napkin|냅킨|🧻
+necklace|목걸이|📿
+oak|참나무|🌳
+oar|노|🚣
+ostrich|타조|🐦
+otter|수달|🦦
+oyster|굴|🦪
+paddle|노; 노를 젓다|🛶
+paintbrush|붓|🖌️
+pancake|팬케이크|🥞
+parachute|낙하산|🪂
+pea|완두콩|🫛
+peacock|공작|🦚
+peanut|땅콩|🥜
+pebble|조약돌|🪨
+peel|껍질을 벗기다|🍌
+pickle|피클|🥒
+pigeon|비둘기|🕊️
+pinwheel|바람개비|🎐
+plum|자두|🍑
+polar bear|북극곰|🐻‍❄️
+pony|조랑말|🐴
+poodle|푸들|🐩
+porridge|죽|🥣
+pretzel|프레첼|🥨
+puddle|물웅덩이|💧
+puppet|꼭두각시 인형|🎎
+raccoon|너구리|🦝
+radish|무|🥕
+raft|뗏목|🛶
+rainstorm|폭풍우|⛈️
+rake|갈퀴|🧹
+raspberry|라즈베리|🍓
+rat|쥐|🐀
+reindeer|순록|🦌
+rhino|코뿔소|🦏
+ribbon|리본|🎀
+rice cake|떡|🍡
+roller coaster|롤러코스터|🎢
+rooster|수탉|🐓
+rug|깔개|🟫
+sack|자루|💰
+sandcastle|모래성|🏰
+sausage|소시지|🌭
+saxophone|색소폰|🎷
+scooter|스쿠터|🛴
+scorpion|전갈|🦂
+seagull|갈매기|🐦
+seahorse|해마|🐴
+seaweed|해초, 김|🌿
+seesaw|시소|⚖️
+shampoo|샴푸|🧴
+shrimp|새우|🦐
+skateboard|스케이트보드|🛹
+skunk|스컹크|🦨
+slipper|슬리퍼|🩴
+sloth|나무늘보|🦥
+snore|코를 골다|😴
+snowflake|눈송이|❄️
+spaghetti|스파게티|🍝
+sparrow|참새|🐦
+spinach|시금치|🥬
+sponge|스펀지|🧽
+squid|오징어|🦑
+stapler|스테이플러|📎
+starfish|불가사리|⭐
+steak|스테이크|🥩
+stork|황새|🐦
+straw|빨대, 짚|🥤
+sunflower|해바라기|🌻
+syrup|시럽|🍯
+tadpole|올챙이|🐸
+tambourine|탬버린|🪘
+teapot|찻주전자|🫖
+thermometer|온도계|🌡️
+tickle|간지럽히다|🤭
+toad|두꺼비|🐸
+toast|토스트|🍞
+tofu|두부|🧈
+tongs|집게|🥢
+toothache|치통|🦷
+tractor|트랙터|🚜
+trampoline|트램펄린|🤸
+treehouse|나무 위 집|🛖
+tulip|튤립|🌷
+turkey|칠면조|🦃
+tutu|발레 치마|🩰
+twinkle|반짝이다|✨
+vanilla|바닐라|🍦
+vest|조끼|🦺
+vine|덩굴|🍇
+vinegar|식초|🍶
+waffle|와플|🧇
+walnut|호두|🌰
+walrus|바다코끼리|🦭
+wand|마법 지팡이|🪄
+wardrobe|옷장|🚪
+wasp|말벌|🐝
+weed|잡초|🌿
+whisker|수염|🐱
+wink|윙크하다|😉
+woodpecker|딱따구리|🐦
+wrestle|씨름하다|🤼
+xylophone|실로폰|🎶
+yogurt|요구르트|🥛
+yolk|노른자|🍳
+zigzag|지그재그|〰️
+acrobat|곡예사|🤸
+alley|골목|🏘️
+almond|아몬드|🥜
+ambulance|구급차|🚑
+anthem|국가(노래)|🎶
+ape|유인원|🦍
+applaud|박수 치다|👏
+apricot|살구|🍑
+archery|양궁|🏹
+armor|갑옷|🛡️
+astronomy|천문학|🔭
+autograph|사인|✍️
+avenue|대로|🛣️
+badger|오소리|🦡
+ballet|발레|🩰
+bandana|두건|🧣
+barbecue|바비큐|🍖
+bead|구슬|📿
+beaver|비버|🦫
+bin|쓰레기통|🗑️
+biscuit|비스킷|🍪
+blizzard|눈보라|🌨️
+blouse|블라우스|👚
+boxing|권투|🥊
+bracket|괄호|🔣
+brownie|브라우니|🍫
+bumblebee|호박벌|🐝
+cabinet|수납장|🗄️
+canary|카나리아|🐤
+canyon|협곡|🏜️
+cardigan|카디건|🧥
+cello|첼로|🎻
+cheetah|치타|🐆
+chipmunk|다람쥐|🐿️
+cinnamon|계피|🍂
+clover|클로버|☘️
+cocoa|코코아|☕
+comet|혜성|☄️
+coral|산호|🪸
+cozy|아늑한|🛋️
+crib|아기 침대|👶
+crystal|수정|🔮
+cub|새끼(곰, 사자 등)|🐻
+dart|다트|🎯
+doughnut|도넛|🍩
+duckling|새끼 오리|🐥
+dune|모래 언덕|🏜️
+eyebrow|눈썹|🤨
+fern|양치식물|🌿
+ferris wheel|대관람차|🎡
+fin|지느러미|🐟
+flashcard|플래시카드|🃏
+galaxy|은하|🌌
+gardener|정원사|🧑‍🌾
+glitter|반짝이|✨
+goggles|물안경|🥽
+gravy|그레이비소스|🥣
+guinea pig|기니피그|🐹
+hail|우박|🧊
+harp|하프|🎶
+hawk|매|🦅
+heel|발뒤꿈치|🦶
+herb|허브|🌿
+hippopotamus|하마|🦛
+hoodie|후드티|🧥
+hummingbird|벌새|🐦
+iceberg|빙산|🧊
+iguana|이구아나|🦎
+jaguar|재규어|🐆
+jasmine|재스민|🌼
+jellybean|젤리빈|🍬
+kayak|카약|🛶
+ketchup|케첩|🍅
+lavender|라벤더|💜
+leopard|표범|🐆
+lily|백합|🌸
+lobster|바닷가재|🦞
+magpie|까치|🐦
+mitt|글러브|🧤
+moonlight|달빛|🌙
+nap|낮잠|😴
+nightmare|악몽|😱
+oatmeal|오트밀|🥣
+orchard|과수원|🍎
+parsley|파슬리|🌿
+peppermint|박하|🌿
+pine|소나무|🌲
+plumber|배관공|🔧
+pouch|주머니|👝
+quilt|누비이불|🛏️
+rattle|딸랑이|🪇
+recorder|리코더, 녹음기|🎶
+riddle|수수께끼|❓
+saucer|받침 접시|☕
+scarecrow|허수아비|🌾
+shovel|삽|🪏
+silkworm|누에|🐛
+snorkel|스노클|🤿
+sprout|새싹|🌱
+squash|호박|🎃
+stew|스튜|🍲
+sundae|선디 아이스크림|🍨
+swimmer|수영 선수|🏊
+taco|타코|🌮
+thimble|골무|🧵
+thorn|가시|🌹
+tissue|휴지|🧻
+torch|횃불|🔥
+trunk|나무줄기, 코끼리 코|🐘
+umpire|심판|🧑‍⚖️
+vulture|독수리(대머리)|🦅
+wagon|수레|🛒
+whale shark|고래상어|🦈
+windmill|풍차|🌬️
+yak|야크|🐂

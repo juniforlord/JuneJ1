@@ -1,0 +1,720 @@
+ability|능력|💪
+able|~할 수 있는|👍
+abroad|해외에|✈️
+accept|받아들이다|🤝
+accident|사고|🚑
+achieve|성취하다|🏆
+action|행동|🎬
+active|활동적인|🏃
+activity|활동|🤸
+actually|실제로|❗
+adventure|모험|🗺️
+advice|충고|💬
+afford|~할 여유가 있다|💰
+against|~에 반대하여|🆚
+agent|대리인, 요원|🕵️
+aim|목표; 겨냥하다|🎯
+allow|허락하다|✅
+almost|거의|🔜
+among|~사이에|👥
+amount|양|📊
+ancient|고대의|🏺
+announce|발표하다|📢
+another|또 다른|➕
+anyone|누구나|👥
+anything|무엇이든|❔
+anyway|어쨌든|🤷
+appear|나타나다|🎩
+area|지역|🗺️
+argue|논쟁하다|🗯️
+army|군대|🪖
+arrange|정리하다|🗂️
+article|기사, 글|📰
+attack|공격하다|⚔️
+attention|주의, 관심|👀
+audience|관객|👏
+avoid|피하다|🙅
+award|상|🏅
+background|배경|🖼️
+balance|균형|⚖️
+bark|짖다|🐕
+base|기초, 기지|🏗️
+basic|기본적인|🔤
+battle|전투|⚔️
+beat|이기다, 두드리다|🥁
+beauty|아름다움|🌹
+bedroom|침실|🛏️
+beef|소고기|🥩
+beginning|시작|🚦
+behave|행동하다|🙇
+belong|속하다|🏷️
+below|~아래에|⬇️
+bend|구부리다|🙇
+benefit|이익|➕
+bit|조금|🤏
+blind|눈이 먼|🦯
+blood|피|🩸
+boil|끓다|♨️
+bomb|폭탄|💣
+border|국경|🛂
+born|태어난|👶
+boss|상사|👔
+bother|귀찮게 하다|😤
+brand|상표|🏷️
+breath|숨|😮‍💨
+breathe|숨쉬다|🌬️
+brick|벽돌|🧱
+brief|짧은|⏱️
+broad|넓은|↔️
+broadcast|방송하다|📡
+bucket|양동이|🪣
+budget|예산|💵
+bull|황소|🐂
+burst|터지다|💥
+bury|묻다|⚰️
+business|사업|💼
+cafeteria|구내식당|🍽️
+calm|침착한|😌
+campaign|캠페인|📣
+cancel|취소하다|❌
+capital|수도|🏛️
+captain|선장, 주장|🧑‍✈️
+career|직업, 경력|💼
+case|경우, 상자|💼
+cash|현금|💵
+cause|원인; 일으키다|➡️
+celebrate|축하하다|🎉
+cell|세포|🦠
+century|세기, 100년|💯
+certain|확실한|✅
+chain|사슬|⛓️
+challenge|도전|🧗
+champion|챔피언|🏆
+chance|기회|🍀
+character|성격, 등장인물|🎭
+charge|요금; 충전하다|🔋
+chat|수다 떨다|💬
+cheer|응원하다|📣
+chemical|화학의|⚗️
+chest|가슴|🫁
+chief|우두머리|👑
+choice|선택|🔀
+citizen|시민|🧑
+clap|박수 치다|👏
+clear|맑은, 분명한|🔍
+climber|등반가|🧗
+clothing|의류|👚
+coast|해안|🏖️
+code|암호, 코드|💻
+college|대학|🎓
+comedy|코미디|😂
+comfort|위로하다|🤗
+common|흔한, 공통의|👥
+communicate|소통하다|💬
+community|공동체|🏘️
+compare|비교하다|⚖️
+complete|완성하다|✅
+condition|상태, 조건|📋
+congratulate|축하하다|🎊
+connect|연결하다|🔗
+consider|고려하다|🤔
+contain|포함하다|📦
+continue|계속하다|⏩
+control|조절하다|🎛️
+conversation|대화|💬
+cooperate|협력하다|🤝
+copy|복사하다|📄
+cough|기침하다|😷
+could|~할 수 있었다|🔄
+create|창조하다|✨
+creature|생물|🐉
+crime|범죄|🚔
+crop|농작물|🌾
+culture|문화|🎎
+cure|치료하다|💊
+custom|관습|🎎
+customer|고객|🛍️
+damage|손상|💥
+danger|위험|⚠️
+data|자료|📊
+deal|거래; 다루다|🤝
+death|죽음|💀
+decorate|장식하다|🎄
+degree|도, 정도|🌡️
+deliver|배달하다|📦
+depend|의존하다|🤲
+describe|묘사하다|🖊️
+design|디자인; 설계하다|📐
+destroy|파괴하다|💥
+detail|세부 사항|🔍
+develop|발달시키다|📈
+dialogue|대화|💬
+dictionary|사전|📖
+diet|식단|🥗
+difference|차이|↔️
+direction|방향|🧭
+disappear|사라지다|💨
+discuss|토론하다|🗣️
+disease|질병|🦠
+display|전시하다|🖥️
+distance|거리|📏
+document|문서|📄
+dot|점|⚫
+double|두 배의|✌️
+doubt|의심|🤨
+downtown|시내|🏙️
+drama|드라마|🎭
+drawing|그림|🖍️
+drug|약|💊
+duty|의무|📋
+eager|열망하는|🤩
+earn|벌다|💰
+easily|쉽게|👌
+economy|경제|📈
+education|교육|🎓
+effect|효과|✨
+effort|노력|💦
+either|어느 하나의|🔀
+elect|선출하다|🗳️
+electric|전기의|⚡
+electricity|전기|🔌
+elementary|초등의|🏫
+else|그 밖의|➕
+emotion|감정|💗
+encourage|격려하다|📣
+enemy|적|👿
+energy|에너지|⚡
+engine|엔진|⚙️
+engineer|기술자|👷
+entrance|입구|🚪
+environment|환경|🌍
+equal|같은, 동등한|🟰
+error|오류|⚠️
+escape|탈출하다|🏃
+especially|특히|⭐
+everyday|매일의|📆
+everything|모든 것|💯
+everywhere|어디에나|🌐
+exact|정확한|🎯
+exam|시험|📝
+except|~을 제외하고|🚫
+exchange|교환하다|🔄
+exciting|신나는|🎢
+excuse|변명; 용서하다|🙏
+exhibition|전시회|🖼️
+exist|존재하다|🌟
+expect|기대하다|🤞
+experience|경험|🧗
+experiment|실험|🧪
+expert|전문가|🧑‍🔬
+express|표현하다|🗨️
+extra|추가의|➕
+fact|사실|📌
+factory|공장|🏭
+fairy tale|동화|🧚
+false|거짓의|❌
+fashion|패션|👗
+fault|잘못|⚠️
+fear|두려움|😱
+feed|먹이를 주다|🍼
+female|여성의|♀️
+fever|열|🤒
+fiction|소설|📚
+figure|모양, 인물, 숫자|🔢
+file|파일, 서류철|🗂️
+film|영화, 필름|🎞️
+final|마지막의|🏁
+firm|단단한; 회사|🏢
+fit|맞다; 건강한|👕
+flat|평평한|➖
+flight|비행|✈️
+float|뜨다|🛟
+flood|홍수|🌊
+flow|흐르다|🌊
+focus|집중하다|🎯
+fold|접다|📄
+folk|민속의|🎎
+foreign|외국의|🌐
+forever|영원히|♾️
+form|형태; 형성하다|🔷
+fortune|운, 재산|🍀
+forward|앞으로|⏩
+frank|솔직한|🗣️
+freedom|자유|🕊️
+freeze|얼다|🥶
+frequent|빈번한|🔁
+friendship|우정|🤝
+frighten|겁주다|😱
+fry|튀기다|🍳
+fuel|연료|⛽
+function|기능|⚙️
+fund|기금|💰
+furniture|가구|🛋️
+gain|얻다|📈
+gallery|미술관|🖼️
+garage|차고|🚗
+gas|가스, 휘발유|⛽
+gather|모으다|🧺
+general|일반적인|📋
+generation|세대|👨‍👩‍👧
+gesture|몸짓|🤌
+goods|상품|📦
+government|정부|🏛️
+grab|움켜잡다|✊
+grain|곡물|🌾
+gravity|중력|🍎
+greet|인사하다|👋
+guard|경비원; 지키다|💂
+guide|안내자; 안내하다|🧭
+guy|녀석, 남자|🧑
+hang|걸다|🖼️
+harm|해|⚠️
+harmony|조화|🎶
+harvest|수확|🌾
+hate|싫어하다|😡
+headache|두통|🤕
+heal|치유하다|🩹
+heaven|천국|☁️
+height|높이, 키|📏
+hell|지옥|🔥
+hike|도보 여행하다|🥾
+hire|고용하다|🤝
+hit|치다|🥊
+honor|명예|🎖️
+horror|공포|😱
+host|주인, 진행자|🎤
+huge|거대한|🐋
+humor|유머|😆
+hunt|사냥하다|🏹
+hunter|사냥꾼|🏹
+husband|남편|🤵
+ice skating|스케이트 타기|⛸️
+image|이미지|🖼️
+imagine|상상하다|💭
+improve|개선하다|📈
+include|포함하다|📥
+increase|증가하다|📈
+indeed|정말로|❗
+independent|독립적인|🗽
+industry|산업|🏭
+information|정보|ℹ️
+injure|다치게 하다|🤕
+ink|잉크|🖋️
+insist|주장하다|☝️
+instead|대신에|🔄
+instrument|악기, 도구|🎻
+intelligent|똑똑한|🧠
+interest|흥미|🤔
+international|국제적인|🌐
+internet|인터넷|🌐
+interview|면접, 인터뷰|🎤
+introduce|소개하다|🙋
+invent|발명하다|💡
+invention|발명품|⚙️
+iron|철; 다리미|🧲
+item|품목|📦
+jail|감옥|⛓️
+jog|조깅하다|🏃
+joy|기쁨|😄
+judge|판사; 판단하다|⚖️
+juicy|즙이 많은|🍑
+jump rope|줄넘기|🪢
+junk food|정크푸드|🍟
+justice|정의|⚖️
+kindness|친절|💝
+knowledge|지식|📚
+label|상표, 꼬리표|🏷️
+lack|부족|🫙
+lady|숙녀|👩
+landscape|풍경|🏞️
+laptop|노트북|💻
+law|법|⚖️
+lawyer|변호사|🧑‍⚖️
+lay|놓다, 낳다|🥚
+lead|이끌다|🚩
+leader|지도자|🧑‍✈️
+leather|가죽|👜
+level|수준|📶
+lift|들어 올리다|🏋️
+limit|한계|🚧
+link|연결|🔗
+liquid|액체|💧
+local|지역의|📍
+lord|군주|👑
+loss|손실|📉
+lovely|사랑스러운|🥰
+luck|운|🍀
+magazine|잡지|📰
+major|주요한|⭐
+male|남성의|♂️
+manage|관리하다|📋
+mark|표시|✔️
+marriage|결혼|💍
+mask|가면, 마스크|😷
+master|주인, 달인|🥋
+match|경기; 성냥|🔥
+material|재료|🧵
+maximum|최대의|🔝
+meaning|의미|💭
+measure|측정하다|📏
+media|매체|📺
+member|회원|🪪
+mention|언급하다|💬
+method|방법|📋
+mind|마음|🧠
+minimum|최소의|⬇️
+mission|임무|🎯
+modern|현대의|🏙️
+monster|괴물|👾
+mood|기분|🎭
+motor|모터|⚙️
+mud|진흙|🟤
+murder|살인|🔪
+muscle|근육|💪
+mystery|신비, 미스터리|🕵️
+national|국가의|🏳️
+natural|자연의|🌿
+navy|해군|⚓
+necessary|필요한|❗
+negative|부정적인|➖
+nephew|조카(남)|👦
+niece|조카(여)|👧
+nobody|아무도 ~않다|🈳
+normal|보통의|🟰
+notice|알아차리다; 공지|📌
+novel|소설|📘
+nowadays|요즘|📅
+object|물체|📦
+offer|제안하다|🤲
+officer|장교, 경찰관|👮
+online|온라인의|🌐
+opinion|의견|💬
+opportunity|기회|🚪
+opposite|반대의|↔️
+order|주문; 명령|📝
+ordinary|평범한|🟰
+organize|조직하다|🗂️
+origin|기원|🌱
+outdoor|야외의|🏕️
+oven|오븐|🔥
+owner|주인|🔑
+pack|싸다|🎒
+pain|고통|🤕
+pale|창백한|😶
+panic|공황|😱
+paragraph|단락|📝
+partner|짝, 동료|🤝
+passenger|승객|🧳
+passport|여권|🛂
+patient|환자; 참을성 있는|🤒
+pattern|무늬, 패턴|🔶
+pause|잠시 멈추다|⏸️
+perform|공연하다|🎭
+performance|공연|🎤
+perhaps|아마도|🤷
+period|기간|⏳
+permit|허가하다|🆗
+personal|개인의|🙋
+photo|사진|📸
+photographer|사진작가|📷
+physical|신체의|💪
+pity|동정, 유감|🥺
+plain|평범한; 평원|🌾
+plastic|플라스틱|🥤
+platform|승강장|🚉
+pleasure|기쁨|😊
+plenty|풍부함|🧺
+poem|시|📜
+poet|시인|✒️
+poison|독|☠️
+pole|막대기, 극|🧭
+pollution|오염|🏭
+pond|연못|🦆
+position|위치|📍
+positive|긍정적인|➕
+possible|가능한|✅
+pour|붓다|🫗
+power|힘|⚡
+powerful|강력한|💪
+praise|칭찬하다|👏
+pray|기도하다|🙏
+president|대통령, 회장|🏛️
+press|누르다|👇
+pressure|압력|🎈
+pretend|~인 척하다|🎭
+prevent|막다|🛡️
+print|인쇄하다|🖨️
+prison|감옥|⛓️
+private|개인적인|🔒
+prize|상|🏆
+produce|생산하다|🏭
+product|제품|📦
+professor|교수|🧑‍🏫
+program|프로그램|💻
+progress|진전|📈
+protect|보호하다|🛡️
+prove|증명하다|✅
+provide|제공하다|🤲
+public|공공의|🏛️
+punch|주먹으로 치다|👊
+purpose|목적|🎯
+quality|질|💎
+quarter|4분의 1|🕒
+quit|그만두다|🛑
+quite|꽤|👌
+radio|라디오|📻
+rainforest|열대우림|🌳
+raise|올리다, 기르다|⬆️
+rapid|빠른|⚡
+rare|드문|💎
+rate|비율|📊
+reach|도달하다|🙌
+react|반응하다|⚡
+reality|현실|🌍
+realize|깨닫다|💡
+reason|이유|❓
+receive|받다|📥
+recent|최근의|🆕
+recipe|요리법|📜
+record|기록; 녹음하다|📼
+reduce|줄이다|📉
+refrigerator|냉장고|🧊
+refuse|거절하다|🙅
+regular|규칙적인|🔁
+relax|휴식하다|🛀
+release|풀어주다, 발표하다|🕊️
+remain|남다|📌
+remove|제거하다|🗑️
+rent|빌리다; 집세|🏠
+repair|수리하다|🔧
+reply|대답하다|↩️
+report|보고서; 보고하다|📑
+represent|대표하다|🙋
+rescue|구조하다|🚁
+research|연구|🔬
+reserve|예약하다|📅
+respect|존경하다|🙇
+respond|대답하다|💬
+responsible|책임 있는|🧑‍💼
+result|결과|📊
+review|복습하다|🔁
+reward|보상|🎁
+rhythm|리듬|🥁
+rise|오르다|📈
+risk|위험|⚠️
+role|역할|🎭
+romantic|낭만적인|💕
+root|뿌리|🌱
+rose|장미|🌹
+row|줄; 노를 젓다|🚣
+royal|왕실의|👑
+rubber|고무|🎈
+rude|무례한|😤
+rumor|소문|🗣️
+rush|서두르다|💨
+sadness|슬픔|😢
+sailor|선원|⚓
+salary|월급|💵
+sale|판매, 할인|🏷️
+sauce|소스|🥫
+scene|장면|🎬
+schedule|일정|🗓️
+scholar|학자|🎓
+scream|비명 지르다|😱
+screen|화면|🖥️
+search|찾다|🔍
+secretary|비서|📋
+section|부분|➗
+security|보안|🔐
+seem|~처럼 보이다|👀
+select|선택하다|👆
+sense|감각|👃
+serious|심각한, 진지한|😐
+serve|제공하다, 시중들다|🍽️
+service|서비스|🛎️
+set|놓다; 세트|🧩
+several|몇몇의|🔢
+shade|그늘|⛱️
+shadow|그림자|👤
+shake|흔들다|🤝
+shall|~할까요|❓
+shoot|쏘다|🎯
+shore|해안|🏖️
+sight|시력, 광경|👁️
+signal|신호|🚦
+silence|침묵|🤫
+silly|어리석은|🤪
+similar|비슷한|🟰
+sink|가라앉다; 싱크대|🚰
+situation|상황|📋
+skill|기술|🛠️
+slave|노예|⛓️
+slim|날씬한|🧍
+social|사회의|👥
+society|사회|🏙️
+soil|흙|🟤
+solar|태양의|☀️
+solve|풀다|🧩
+somebody|누군가|🧑
+sometime|언젠가|📅
+somewhere|어딘가에|📍
+sore|아픈|🤕
+soul|영혼|👻
+source|근원|💧
+spare|여분의|➕
+species|종|🦎
+speech|연설|🎤
+speed|속도|🏎️
+spell|철자를 쓰다|🔤
+spirit|정신|👻
+spot|점, 장소|📍
+spread|퍼뜨리다|🧈
+staff|직원|👥
+standard|기준|📏
+statue|조각상|🗽
+steal|훔치다|🦹
+steam|증기|♨️
+stomachache|복통|🤢
+storm|폭풍|⛈️
+stranger|낯선 사람|🕵️
+strength|힘|💪
+stress|스트레스|😫
+stretch|뻗다|🤸
+strict|엄격한|😠
+structure|구조|🏗️
+style|스타일|💇
+succeed|성공하다|🏆
+success|성공|🏆
+suddenly|갑자기|⚡
+suffer|고통받다|😣
+suggest|제안하다|💡
+suit|정장|🤵
+supply|공급하다|📦
+support|지지하다|🤝
+suppose|가정하다|🤔
+surface|표면|🟦
+survive|살아남다|🌵
+swallow|삼키다; 제비|🐦
+sweat|땀|💦
+system|체계|⚙️
+talent|재능|🌟
+target|목표|🎯
+task|과제|📋
+tax|세금|💸
+technology|기술|🤖
+temperature|온도|🌡️
+temple|절, 사원|🛕
+terrific|아주 좋은|🤩
+thief|도둑|🦹
+thumb|엄지손가락|👍
+thunder|천둥|🌩️
+tidy|깔끔한|🧹
+tip|끝, 팁|💡
+title|제목|🔠
+tongue|혀|👅
+tool|도구|🛠️
+topic|주제|💬
+total|전체의|➕
+tough|힘든, 강인한|💪
+tourist|관광객|📸
+trade|무역|🚢
+tradition|전통|🎎
+traditional|전통적인|🏯
+trail|오솔길|🥾
+training|훈련|🏋️
+translate|번역하다|🔤
+trap|덫|🪤
+treat|대하다, 치료하다|💊
+trick|속임수|🃏
+trouble|어려움|😣
+trust|믿다|🤝
+truth|진실|✅
+tutor|가정교사|🧑‍🏫
+twice|두 번|✌️
+unique|독특한|🦄
+universe|우주|🌌
+university|대학교|🎓
+unless|~하지 않으면|🚫
+upon|~위에|⬆️
+upstairs|위층으로|⬆️
+useful|유용한|🛠️
+usual|평소의|🔁
+valley|계곡|🏞️
+valuable|귀중한|💎
+value|가치|💎
+various|다양한|🌈
+victory|승리|✌️
+video|비디오|📹
+view|경치, 견해|🏞️
+violent|폭력적인|👊
+virus|바이러스|🦠
+volleyball|배구|🏐
+volunteer|자원봉사자|🙋
+vote|투표하다|🗳️
+wake up|일어나다|⏰
+wallpaper|벽지|🖼️
+warn|경고하다|⚠️
+waste|낭비하다; 쓰레기|🗑️
+wave|파도; 흔들다|🌊
+way|길, 방법|🛣️
+wealth|부|💰
+weapon|무기|🗡️
+website|웹사이트|🌐
+weekend|주말|🎉
+weight|무게|⚖️
+wheelchair|휠체어|♿
+whisper|속삭이다|🤫
+whistle|호루라기|📯
+wife|아내|👰
+wire|철사|➰
+wisdom|지혜|🦉
+within|~이내에|📥
+wonder|궁금하다|🤔
+wooden|나무로 된|🪵
+wool|양모|🧶
+worth|가치 있는|💎
+would|~할 것이다|🔮
+wound|상처|🩹
+wrap|싸다|🎁
+yell|소리치다|📢
+youth|젊음|🧒
+zone|구역|🚧
+bathtub|욕조|🛁
+blackboard|칠판|🧑‍🏫
+calculator|계산기|🧮
+cartoon|만화|📺
+classmate|반 친구|🧑‍🤝‍🧑
+cleaner|청소기, 청소부|🧹
+closet|벽장|🚪
+cloth|천|🧵
+crosswalk|횡단보도|🚸
+dessert|후식|🍨
+downstairs|아래층으로|⬇️
+fisherman|어부|🎣
+grocery|식료품점|🛒
+haircut|이발|💇
+handsome|잘생긴|😎
+headphones|헤드폰|🎧
+homework|숙제|📝
+housework|집안일|🧹
+kindergarten|유치원|🧸
+mailbox|우편함|📫
+playroom|놀이방|🧸
+rainboots|장화|🥾
+schoolbag|책가방|🎒
+seafood|해산물|🦐
+sidewalk|인도|🚶
+snowball|눈뭉치|⚪
+storybook|이야기책|📖
+sunglasses|선글라스|🕶️
+sunrise|일출|🌅
+sunset|일몰|🌇
+supermarket|슈퍼마켓|🛒
+sweet potato|고구마|🍠
+swimsuit|수영복|🩱
+teenager|십대|🧑
+thunderstorm|뇌우|⛈️
+timetable|시간표|🗓️
+vet|수의사|🐕
+waiter|종업원|🤵
+weekday|평일|📅

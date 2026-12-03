@@ -1,0 +1,568 @@
+apple|사과|🍎
+banana|바나나|🍌
+orange|오렌지|🍊
+grape|포도|🍇
+strawberry|딸기|🍓
+watermelon|수박|🍉
+peach|복숭아|🍑
+pear|배|🍐
+lemon|레몬|🍋
+cherry|체리|🍒
+melon|멜론|🍈
+tomato|토마토|🍅
+potato|감자|🥔
+carrot|당근|🥕
+corn|옥수수|🌽
+onion|양파|🧅
+egg|달걀|🥚
+milk|우유|🥛
+water|물|💧
+juice|주스|🧃
+bread|빵|🍞
+rice|쌀, 밥|🍚
+cake|케이크|🍰
+cookie|쿠키|🍪
+candy|사탕|🍬
+pizza|피자|🍕
+chicken|닭, 닭고기|🍗
+fish|물고기, 생선|🐟
+meat|고기|🥩
+soup|수프|🍲
+salad|샐러드|🥗
+sandwich|샌드위치|🥪
+hamburger|햄버거|🍔
+noodle|국수|🍜
+cheese|치즈|🧀
+butter|버터|🧈
+jam|잼|🍯
+ice cream|아이스크림|🍦
+chocolate|초콜릿|🍫
+pie|파이|🥧
+food|음식|🍱
+dog|개|🐶
+cat|고양이|🐱
+bird|새|🐦
+cow|소|🐄
+pig|돼지|🐷
+horse|말|🐴
+sheep|양|🐑
+goat|염소|🐐
+duck|오리|🦆
+rabbit|토끼|🐰
+mouse|쥐|🐭
+lion|사자|🦁
+tiger|호랑이|🐯
+bear|곰|🐻
+monkey|원숭이|🐵
+elephant|코끼리|🐘
+giraffe|기린|🦒
+zebra|얼룩말|🦓
+fox|여우|🦊
+wolf|늑대|🐺
+frog|개구리|🐸
+snake|뱀|🐍
+turtle|거북|🐢
+whale|고래|🐳
+dolphin|돌고래|🐬
+shark|상어|🦈
+penguin|펭귄|🐧
+owl|부엉이|🦉
+bee|벌|🐝
+ant|개미|🐜
+butterfly|나비|🦋
+spider|거미|🕷️
+animal|동물|🐾
+zoo|동물원|🦁
+red|빨간색|🟥
+blue|파란색|🟦
+yellow|노란색|🟨
+green|초록색|🟩
+purple|보라색|🟪
+pink|분홍색|🌸
+brown|갈색|🟫
+black|검은색|⬛
+white|흰색|⬜
+gray|회색|🩶
+color|색깔|🎨
+one|하나, 1|1️⃣
+two|둘, 2|2️⃣
+three|셋, 3|3️⃣
+four|넷, 4|4️⃣
+five|다섯, 5|5️⃣
+six|여섯, 6|6️⃣
+seven|일곱, 7|7️⃣
+eight|여덟, 8|8️⃣
+nine|아홉, 9|9️⃣
+ten|열, 10|🔟
+eleven|열하나, 11|🔢
+twelve|열둘, 12|🕛
+zero|영, 0|0️⃣
+number|숫자|🔢
+mom|엄마|👩
+dad|아빠|👨
+mother|어머니|👩
+father|아버지|👨
+brother|형, 오빠, 남동생|👦
+sister|누나, 언니, 여동생|👧
+baby|아기|👶
+grandmother|할머니|👵
+grandfather|할아버지|👴
+family|가족|👨‍👩‍👧‍👦
+friend|친구|🧑‍🤝‍🧑
+boy|소년|👦
+girl|소녀|👧
+man|남자|👨
+woman|여자|👩
+teacher|선생님|🧑‍🏫
+student|학생|🧑‍🎓
+doctor|의사|🧑‍⚕️
+nurse|간호사|👩‍⚕️
+cook|요리사; 요리하다|🧑‍🍳
+farmer|농부|🧑‍🌾
+police officer|경찰관|👮
+firefighter|소방관|🧑‍🚒
+head|머리|🗣️
+face|얼굴|🙂
+eye|눈|👁️
+ear|귀|👂
+nose|코|👃
+mouth|입|👄
+tooth|이, 치아|🦷
+hair|머리카락|💇
+hand|손|✋
+arm|팔|💪
+leg|다리|🦵
+foot|발|🦶
+finger|손가락|☝️
+body|몸|🧍
+school|학교|🏫
+class|수업, 반|📚
+book|책|📕
+pen|펜|🖊️
+pencil|연필|✏️
+eraser|지우개|🧽
+ruler|자|📏
+bag|가방|🎒
+desk|책상|🪑
+chair|의자|🪑
+board|칠판, 판|🧑‍🏫
+notebook|공책|📓
+paper|종이|📄
+scissors|가위|✂️
+glue|풀|🧴
+crayon|크레파스|🖍️
+map|지도|🗺️
+clock|시계|🕰️
+watch|손목시계; 보다|⌚
+house|집|🏠
+home|집, 가정|🏡
+room|방|🚪
+door|문|🚪
+window|창문|🪟
+bed|침대|🛏️
+table|탁자|🍽️
+sofa|소파|🛋️
+kitchen|부엌|🍳
+bathroom|욕실, 화장실|🛁
+garden|정원|🌷
+toy|장난감|🧸
+doll|인형|🪆
+ball|공|⚽
+robot|로봇|🤖
+kite|연|🪁
+box|상자|📦
+cup|컵|☕
+dish|접시, 요리|🍽️
+spoon|숟가락|🥄
+fork|포크|🍴
+knife|칼|🔪
+TV|텔레비전|📺
+phone|전화기|📱
+computer|컴퓨터|💻
+lamp|램프|💡
+key|열쇠|🔑
+car|자동차|🚗
+bus|버스|🚌
+train|기차|🚆
+bike|자전거|🚲
+bicycle|자전거|🚲
+ship|배|🚢
+boat|보트, 배|⛵
+airplane|비행기|✈️
+taxi|택시|🚕
+truck|트럭|🚚
+sun|해, 태양|☀️
+moon|달|🌙
+star|별|⭐
+sky|하늘|🌌
+cloud|구름|☁️
+rain|비|🌧️
+snow|눈|❄️
+wind|바람|🌬️
+tree|나무|🌳
+flower|꽃|🌼
+grass|풀, 잔디|🌱
+leaf|나뭇잎|🍃
+river|강|🏞️
+sea|바다|🌊
+mountain|산|⛰️
+hill|언덕|⛰️
+rock|바위|🪨
+park|공원|🏞️
+weather|날씨|🌤️
+sunny|화창한|☀️
+rainy|비 오는|🌧️
+snowy|눈 오는|🌨️
+cloudy|흐린|☁️
+windy|바람 부는|🌬️
+hot|더운, 뜨거운|🥵
+cold|추운, 차가운|🥶
+warm|따뜻한|🌡️
+cool|시원한, 멋진|😎
+spring|봄|🌸
+summer|여름|🏖️
+fall|가을; 떨어지다|🍂
+autumn|가을|🍁
+winter|겨울|⛄
+day|날, 낮|🌞
+night|밤|🌃
+morning|아침|🌅
+afternoon|오후|🌇
+evening|저녁|🌆
+today|오늘|📅
+tomorrow|내일|📆
+yesterday|어제|🗓️
+week|주, 일주일|🗓️
+month|달, 월|📅
+year|해, 년|🎉
+Monday|월요일|📅
+Tuesday|화요일|📅
+Wednesday|수요일|📅
+Thursday|목요일|📅
+Friday|금요일|📅
+Saturday|토요일|📅
+Sunday|일요일|📅
+time|시간|⏰
+birthday|생일|🎂
+party|파티|🎉
+gift|선물|🎁
+hat|모자|👒
+cap|야구 모자|🧢
+shirt|셔츠|👕
+pants|바지|👖
+skirt|치마|👗
+dress|원피스, 드레스|👗
+shoes|신발|👟
+socks|양말|🧦
+coat|외투, 코트|🧥
+jacket|재킷|🧥
+glasses|안경|👓
+gloves|장갑|🧤
+umbrella|우산|☂️
+clothes|옷|👚
+big|큰|🐘
+small|작은|🐭
+long|긴|📏
+short|짧은, 키가 작은|📐
+tall|키가 큰|🦒
+fast|빠른|🐆
+slow|느린|🐢
+happy|행복한|😊
+sad|슬픈|😢
+angry|화난|😠
+hungry|배고픈|🤤
+thirsty|목마른|🥤
+tired|피곤한|😩
+sleepy|졸린|😪
+good|좋은|👍
+bad|나쁜|👎
+new|새로운|✨
+old|늙은, 오래된|👴
+young|어린, 젊은|🧒
+pretty|예쁜|🌷
+cute|귀여운|🥰
+beautiful|아름다운|🌹
+nice|좋은, 친절한|😊
+kind|친절한; 종류|🤝
+strong|강한|💪
+weak|약한|🥀
+fat|뚱뚱한|🐷
+thin|마른, 얇은|🥢
+clean|깨끗한; 청소하다|🧼
+dirty|더러운|💩
+full|배부른, 가득 찬|🈵
+empty|비어 있는|🫙
+easy|쉬운|👌
+difficult|어려운|🧩
+hard|단단한, 어려운|🪨
+soft|부드러운|🧸
+high|높은|🔝
+low|낮은|⬇️
+heavy|무거운|🏋️
+light|가벼운; 빛|💡
+dark|어두운|🌑
+bright|밝은|🔆
+yes|네, 응|⭕
+no|아니요|❌
+hello|안녕(만날 때)|👋
+hi|안녕|👋
+goodbye|안녕(헤어질 때)|👋
+bye|안녕, 잘 가|👋
+please|부디, 제발|🙏
+thank|감사하다|🙏
+sorry|미안한|🙇
+okay|괜찮은, 좋아|👌
+welcome|환영하다|🤗
+I|나는|🙋
+you|너, 너희|👉
+he|그는|👨
+she|그녀는|👩
+we|우리는|👫
+they|그들은|👥
+it|그것|👆
+this|이것|👇
+that|저것|👉
+my|나의|🙋
+your|너의|👉
+go|가다|🚶
+come|오다|🏃
+run|달리다|🏃
+walk|걷다|🚶
+jump|뛰다, 점프하다|🦘
+swim|수영하다|🏊
+fly|날다; 파리|🕊️
+sit|앉다|🪑
+stand|서다|🧍
+eat|먹다|🍽️
+drink|마시다|🥤
+sleep|자다|😴
+wake|깨다|⏰
+read|읽다|📖
+write|쓰다|✍️
+draw|그리다|🖍️
+sing|노래하다|🎤
+dance|춤추다|💃
+play|놀다, 경기하다|🤸
+like|좋아하다|❤️
+love|사랑하다|💖
+see|보다|👀
+look|보다|👀
+hear|듣다|👂
+listen|듣다, 귀 기울이다|🎧
+speak|말하다|🗣️
+say|말하다|💬
+talk|이야기하다|💬
+open|열다|📂
+close|닫다|📁
+make|만들다|🛠️
+have|가지다|🤲
+get|얻다|🎁
+give|주다|🎁
+take|가져가다, 타다|🤲
+want|원하다|🙏
+know|알다|💡
+help|돕다|🆘
+wash|씻다|🧼
+cry|울다|😭
+laugh|웃다|😂
+smile|미소 짓다|😊
+climb|오르다|🧗
+catch|잡다|🧤
+throw|던지다|🤾
+kick|차다|⚽
+push|밀다|👐
+pull|당기다|🪢
+put|놓다|📥
+find|찾다|🔍
+buy|사다|🛒
+sell|팔다|💰
+can|~할 수 있다; 깡통|🥫
+do|하다|✅
+is|~이다|🟰
+am|~이다(I와 함께)|🟰
+are|~이다(you, we, they와 함께)|🟰
+in|~안에|📥
+on|~위에|🔛
+under|~아래에|⬇️
+up|위로|⬆️
+down|아래로|⬇️
+here|여기|📍
+there|거기|👉
+what|무엇|❓
+who|누구|❓
+where|어디|❓
+when|언제|❓
+how|어떻게|❓
+why|왜|❓
+and|그리고|➕
+or|또는|🔀
+but|그러나|↔️
+not|아니다|🚫
+very|매우|‼️
+too|너무, 또한|➕
+all|모두|💯
+many|많은(셀 수 있는)|🔢
+much|많은(셀 수 없는)|🌊
+some|약간의|🤏
+a lot|많이|📚
+soccer|축구|⚽
+baseball|야구|⚾
+basketball|농구|🏀
+tennis|테니스|🎾
+badminton|배드민턴|🏸
+game|게임, 경기|🎮
+music|음악|🎵
+piano|피아노|🎹
+guitar|기타|🎸
+violin|바이올린|🎻
+drum|북, 드럼|🥁
+song|노래|🎶
+picture|그림, 사진|🖼️
+movie|영화|🎬
+art|미술|🎨
+math|수학|➗
+science|과학|🔬
+English|영어|🔤
+Korean|한국어; 한국의|🇰🇷
+Korea|한국|🇰🇷
+country|나라|🗺️
+city|도시|🏙️
+town|마을|🏘️
+street|거리|🛣️
+store|가게|🏪
+shop|가게; 쇼핑하다|🏬
+hospital|병원|🏥
+library|도서관|📚
+bank|은행|🏦
+restaurant|식당|🍽️
+bakery|빵집|🥐
+market|시장|🛒
+museum|박물관|🏛️
+church|교회|⛪
+bus stop|버스 정류장|🚏
+station|역|🚉
+airport|공항|🛫
+beach|해변|🏖️
+farm|농장|🚜
+pool|수영장|🏊
+playground|놀이터|🛝
+name|이름|📛
+age|나이|🎂
+money|돈|💵
+coin|동전|🪙
+day off|쉬는 날|🛌
+breakfast|아침 식사|🥞
+lunch|점심 식사|🍱
+dinner|저녁 식사|🍽️
+snack|간식|🍿
+fine|좋은, 괜찮은|👌
+great|훌륭한|🌟
+wonderful|멋진, 훌륭한|🤩
+super|최고의|🦸
+fun|재미있는; 재미|🥳
+funny|웃기는|🤣
+boring|지루한|🥱
+interesting|흥미로운|🤔
+favorite|가장 좋아하는|⭐
+best|최고의|🥇
+first|첫 번째의|🥇
+second|두 번째의; 초|🥈
+third|세 번째의|🥉
+last|마지막의|🔚
+next|다음의|⏭️
+left|왼쪽|⬅️
+right|오른쪽; 옳은|➡️
+front|앞|⬆️
+back|뒤; 등|🔙
+near|가까운|📍
+far|먼|🔭
+together|함께|🤝
+again|다시|🔁
+now|지금|⏱️
+always|항상|♾️
+often|자주|🔁
+sometimes|가끔|🎲
+never|결코 ~않다|🚫
+hot dog|핫도그|🌭
+French fries|감자튀김|🍟
+popcorn|팝콘|🍿
+donut|도넛|🍩
+honey|꿀|🍯
+salt|소금|🧂
+sugar|설탕|🍬
+tea|차|🍵
+coffee|커피|☕
+kimchi|김치|🥬
+cabbage|양배추, 배추|🥬
+mushroom|버섯|🍄
+pumpkin|호박|🎃
+bean|콩|🫘
+pepper|후추, 고추|🌶️
+garlic|마늘|🧄
+cucumber|오이|🥒
+mango|망고|🥭
+pineapple|파인애플|🍍
+kiwi|키위|🥝
+coconut|코코넛|🥥
+chick|병아리|🐥
+hen|암탉|🐔
+puppy|강아지|🐶
+kitten|새끼 고양이|🐱
+panda|판다|🐼
+koala|코알라|🐨
+kangaroo|캥거루|🦘
+deer|사슴|🦌
+camel|낙타|🐫
+hippo|하마|🦛
+crocodile|악어|🐊
+octopus|문어|🐙
+crab|게|🦀
+snail|달팽이|🐌
+dinosaur|공룡|🦖
+dragon|용|🐉
+unicorn|유니콘|🦄
+squirrel|다람쥐|🐿️
+eagle|독수리|🦅
+parrot|앵무새|🦜
+swan|백조|🦢
+bug|벌레|🐛
+mosquito|모기|🦟
+pet|애완동물|🐕
+tail|꼬리|🐕
+wing|날개|🪽
+uncle|삼촌, 아저씨|👨
+aunt|이모, 고모, 아주머니|👩
+cousin|사촌|🧒
+son|아들|👦
+daughter|딸|👧
+parents|부모님|👪
+kid|아이|🧒
+child|아이|🧒
+children|아이들|👧
+people|사람들|👥
+person|사람|🧑
+king|왕|🤴
+queen|여왕|👸
+prince|왕자|🤴
+princess|공주|👸
+singer|가수|🎤
+dancer|무용수|💃
+pilot|조종사|🧑‍✈️
+scientist|과학자|🧑‍🔬
+artist|예술가, 화가|🧑‍🎨
+driver|운전사|🧑‍✈️
+neck|목|🧣
+shoulder|어깨|🤷
+knee|무릎|🦵
+toe|발가락|🦶
+lip|입술|👄
+cheek|뺨|☺️
+heart|심장, 마음|❤️
+stomach|배, 위|🫃
+toothbrush|칫솔|🪥
+soap|비누|🧼
+towel|수건|🧻
+mirror|거울|🪞
+comb|빗|🪮
+bath|목욕|🛀
+shower|샤워|🚿
