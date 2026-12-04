@@ -325,16 +325,15 @@ body.focus .tabs{display:none}body.focus .app{padding-bottom:0}
         <div><b>하루 학습량</b><div class="seg" id="s-n" style="margin-top:6px"></div></div>
         <div><b>발음 목소리</b><div class="seg" id="s-voice" style="margin-top:6px"></div><p class="mute" style="font-size:14px;margin:6px 0 0" id="s-vnote"></p><div id="s-wv" style="margin-top:10px"></div></div>
         <div><b>카드가 나오면 자동으로 읽기</b><div class="seg" id="s-auto" style="margin-top:6px"></div></div>
-        <div><b>철자 맞추기 문제</b><div class="seg" id="s-spell" style="margin-top:6px"></div></div>
       </div>
       <div class="stack">
         <div class="card">
           <h3 style="font-size:20px;margin-bottom:6px">참고한 앱</h3>
-          <p style="margin:0;font-size:15px">· <b>Duolingo</b>: 매일 목표, 연속 학습(🔥), 경험치, 여러 문제 유형, 틀린 문제는 끝에 다시 풀기<br>· <b>Quizlet·Anki</b>: 낱말 카드 넘기기, 철자 맞추기, 간격 반복(1·3·7·14·30일) 복습</p>
+          <p style="margin:0;font-size:15px">· <b>Duolingo</b>: 매일 목표, 연속 학습(🔥), 경험치, 여러 문제 유형, 틀린 문제는 끝에 다시 풀기<br>· <b>Quizlet·Anki</b>: 낱말 카드 넘기기, 간격 반복(1·3·7·14·30일) 복습</p>
         </div>
         <div class="card">
           <h3 style="font-size:20px;margin-bottom:6px">키보드로도 할 수 있어요</h3>
-          <p style="margin:0;font-size:15px">카드: ← → 넘기기, 스페이스 단어 듣기, E 예문 듣기 · 평가: 1~4 고르기, 알파벳으로 철자 입력, Enter 확인</p>
+          <p style="margin:0;font-size:15px">카드: ← → 넘기기, 스페이스 단어 듣기, E 예문 듣기 · 평가: 1~4 고르기, Enter 확인</p>
         </div>
         <div class="card" id="s-app">
           <h3 style="font-size:20px;margin-bottom:6px">앱으로 설치하기</h3>
@@ -413,7 +412,7 @@ function webSay(text,slow,noVoice){
   const ss=speechSynthesis,u=new SpeechSynthesisUtterance(text);
   if(enVoice&&enVoice.name===brokenV)noVoice=true;
   if(enVoice&&!noVoice){u.voice=enVoice;u.lang=enVoice.lang}else u.lang='en-US';
-  u.rate=slow?0.6:0.9;u.pitch=1;u.volume=1;curU=u; // curU: 크롬에서 말하는 중에 지워지지 않게 붙잡아 둔다
+  u.rate=slow?0.6:0.8;u.pitch=1;u.volume=1;curU=u; // curU: 크롬에서 말하는 중에 지워지지 않게 붙잡아 둔다
   let started=false;
   u.onstart=()=>{started=true;spokeOnce=true;lastV=u.voice?u.voice.name:'기기 기본 목소리';if(noVoice&&enVoice&&!S.vname)brokenV=enVoice.name};
   u.onerror=e=>{if(curU!==u||started||['interrupted','canceled'].includes(e.error))return;if(!noVoice&&enVoice)webSay(text,slow,true);else soundHint()};
@@ -435,7 +434,7 @@ function prefetchAudio(list){if(AUDIO_OK)list.forEach(i=>{if(!W[i])return;const 
 function playWord(text,slow){playFile(audioName(text),text,slow)}
 function playFile(n,text,slow){
   const start=u=>{try{if(HAS_SS)speechSynthesis.cancel()}catch(e){}
-    player.pause();player.src=u;const r=slow?0.7:1;player.defaultPlaybackRate=r;player.playbackRate=r;try{player.preservesPitch=true;player.webkitPreservesPitch=true}catch(e){}
+    player.pause();player.src=u;const r=slow?0.65:0.85;player.defaultPlaybackRate=r;player.playbackRate=r;try{player.preservesPitch=true;player.webkitPreservesPitch=true}catch(e){}
     const pr=player.play();if(pr&&pr.then)pr.then(()=>{spokeOnce=true;lastV='녹음된 발음'}).catch(e=>{if(e&&e.name==='AbortError')return;webSay(text,slow)});else{spokeOnce=true;lastV='녹음된 발음'}};
   if(blobs.has(n))start(blobs.get(n));else audioURL(n).then(start).catch(()=>webSay(text,slow));
 }
@@ -449,14 +448,14 @@ async function downloadAllAudio(btn,out){
 }
 async function say(text,slow){
   if(AUDIO_OK&&/^[a-z][a-z' .-]*$/i.test(text)){playWord(text,slow);return}
-  if(tts&&S.voice!=='browser'){try{await tts.speak(text,{language:'en',rate:slow?0.7:0.95});return}catch(e){if(e&&e.code==='not_granted'){tts=null;renderSet()}if(S.voice==='claude'&&e&&e.code!=='rate_limited')return}}
+  if(tts&&S.voice!=='browser'){try{await tts.speak(text,{language:'en',rate:slow?0.65:0.85});return}catch(e){if(e&&e.code==='not_granted'){tts=null;renderSet()}if(S.voice==='claude'&&e&&e.code!=='rate_limited')return}}
   webSay(text,slow);
 }
 // 예문 듣기: 앱은 audio/ex/<이름>.mp3 녹음, 아니면 목소리로 읽기
 async function sayEx(ix,slow){
   const w=W[ix];if(!w||!w[4])return;
   if(AUDIO_OK){playFile('ex/'+audioName(w[0]),w[4],slow);return}
-  if(tts&&S.voice!=='browser'){try{await tts.speak(w[4],{language:'en',rate:slow?0.7:0.95});return}catch(e){if(e&&e.code==='not_granted'){tts=null}if(S.voice==='claude'&&e&&e.code!=='rate_limited')return}}
+  if(tts&&S.voice!=='browser'){try{await tts.speak(w[4],{language:'en',rate:slow?0.65:0.85});return}catch(e){if(e&&e.code==='not_granted'){tts=null}if(S.voice==='claude'&&e&&e.code!=='rate_limited')return}}
   webSay(w[4],slow);
 }
 // 예문 속 단어 찾기: 꼭 맞는 단어 → 없으면 끝이 붙은 형태(apples, bakes…)
@@ -582,7 +581,6 @@ function distract(ix,field,n=3){
 function buildQs(list,mode){
   const types=['pic','sent','audio','en'];let qs=[];
   shuffle(list).forEach((ix,k)=>{let t=types[k%4];if(t==='sent'&&!exBlank(ix))t='pic';qs.push({ix,t})});
-  if(S.spell&&(mode==='lesson'||mode==='retry'))shuffle(list).slice(0,Math.ceil(list.length/2)).forEach(ix=>qs.push({ix,t:'spell'}));
   return shuffle(qs);
 }
 function startQuiz(list,mode,lv){prefetchAudio(list);cur={mode,lv,list,qs:buildQs(list,mode),i:0,res:{}};view='quiz';show('quiz',true);drawQ()}
@@ -714,7 +712,6 @@ function renderSet(){
   seg($('#s-n'),[['5','5개'],['10','10개'],['15','15개'],['20','20개']],String(S.daily),v=>{S.daily=+v;save();renderSet()});
   seg($('#s-voice'),tts?[['auto','자동'],['claude','Claude 목소리'],['browser','기기 목소리']]:[['auto','기본 목소리']],tts?S.voice:'auto',v=>{S.voice=v;save();renderSet();say('Hello! Nice to meet you.')});
   seg($('#s-auto'),[['1','켜기'],['0','끄기']],S.auto?'1':'0',v=>{S.auto=v==='1';save();renderSet()});
-  seg($('#s-spell'),[['1','넣기'],['0','빼기']],S.spell!==false?'1':'0',v=>{S.spell=v==='1';save();renderSet()});
   renderVoices();
   $('#s-vnote').textContent=AUDIO_OK?'단어와 예문은 앱에 들어 있는 녹음 파일로 들려줘요. 한 번 들은 소리는 인터넷 없이도 나와요.':tts?'자동: Claude 목소리를 먼저 쓰고, 안 될 때 기기 목소리로 읽어요.':'지금은 기기(브라우저) 목소리로 읽어요.';
   renderApp();saveNote();

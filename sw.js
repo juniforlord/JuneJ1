@@ -1,5 +1,5 @@
 // 하루 10단어 - 오프라인 캐시 (새 버전을 올리면 VERSION 숫자를 올려 주세요)
-const VERSION = 'voca10-v4';
+const VERSION = 'voca10-v5';
 const CORE = ['./', './index.html', './words.json', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './fonts/jua.woff2', './fonts/gowun.woff2', './fonts/nunito.woff2'];
