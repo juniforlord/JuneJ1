@@ -1,0 +1,619 @@
+about|This book is about animals.|이 책은 동물에 대한 책이에요.
+above|The bird is above the tree.|새가 나무 위에 있어요.
+across|We walked across the street.|우리는 길을 가로질러 걸었어요.
+act|Don't act like a baby.|아기처럼 행동하지 마.
+add|Add two and three.|2와 3을 더하세요.
+address|What is your address?|네 주소가 뭐니?
+adult|An adult must come with you.|어른이 너와 함께 와야 해요.
+afraid|I am afraid of dogs.|나는 개가 무서워요.
+after|Let's play after school.|방과 후에 놀자.
+ago|I met him two days ago.|나는 이틀 전에 그를 만났어요.
+agree|I agree with you.|나는 너와 같은 생각이야.
+air|Fresh air is good for you.|신선한 공기는 몸에 좋아요.
+album|Look at my photo album.|내 사진 앨범 좀 봐.
+alone|I don't like to be alone.|나는 혼자 있는 걸 좋아하지 않아요.
+along|We walked along the river.|우리는 강을 따라 걸었어요.
+already|I already ate lunch.|나는 이미 점심을 먹었어요.
+also|I also like music.|나도 음악을 좋아해요.
+answer|Do you know the answer?|정답을 아니?
+any|Do you have any questions?|질문 있니?
+apartment|I live in an apartment.|나는 아파트에 살아요.
+around|We ran around the park.|우리는 공원 주위를 달렸어요.
+arrive|We arrive at school at nine.|우리는 아홉 시에 학교에 도착해요.
+ask|Can I ask a question?|질문해도 될까요?
+at|I am at home.|나는 집에 있어요.
+away|The bird flew away.|새가 멀리 날아갔어요.
+bake|Let's bake some cookies.|쿠키를 굽자.
+balloon|I have a red balloon.|나는 빨간 풍선이 있어요.
+band|My brother plays in a band.|우리 형은 밴드에서 연주해요.
+basket|The apples are in the basket.|사과가 바구니 안에 있어요.
+bat|He hit the ball with a bat.|그는 방망이로 공을 쳤어요.
+be|I want to be a doctor.|나는 의사가 되고 싶어요.
+because|I am happy because it's my birthday.|오늘은 내 생일이라서 행복해요.
+become|I want to become a pilot.|나는 조종사가 되고 싶어요.
+before|Wash your hands before dinner.|저녁 먹기 전에 손을 씻어요.
+begin|The class will begin soon.|수업이 곧 시작될 거예요.
+behind|The cat is behind the door.|고양이가 문 뒤에 있어요.
+believe|I believe you.|나는 너를 믿어.
+bell|The school bell is ringing.|학교 종이 울리고 있어요.
+belt|My dad wears a black belt.|우리 아빠는 검은색 허리띠를 매세요.
+bench|Let's sit on the bench.|벤치에 앉자.
+beside|Sit beside me.|내 옆에 앉아.
+between|I sit between Mina and Jun.|나는 미나와 준 사이에 앉아요.
+believe|I believe you.|나는 너를 믿어.
+bill|Can I have the bill, please?|계산서 주시겠어요?
+bite|My dog doesn't bite.|우리 개는 물지 않아요.
+blanket|This blanket is warm.|이 담요는 따뜻해요.
+block|The baby plays with blocks.|아기가 블록을 가지고 놀아요.
+blow|Blow out the candles!|촛불을 불어서 꺼!
+borrow|Can I borrow your eraser?|네 지우개 빌려도 돼?
+both|I like both cats and dogs.|나는 고양이와 개 둘 다 좋아해요.
+bottle|I need a bottle of water.|나는 물 한 병이 필요해요.
+bottom|The coin is at the bottom of the pool.|동전이 수영장 바닥에 있어요.
+bowl|I eat a bowl of rice.|나는 밥 한 그릇을 먹어요.
+brain|Your brain is in your head.|뇌는 머리 안에 있어요.
+branch|A bird is on the branch.|새가 나뭇가지 위에 있어요.
+brave|The little boy is brave.|그 어린 소년은 용감해요.
+break|Don't break the window.|창문을 깨지 마.
+bridge|We crossed the bridge.|우리는 다리를 건넜어요.
+bring|Bring your lunch tomorrow.|내일 도시락을 가져와요.
+brush|Brush your teeth after meals.|식사 후에 이를 닦아요.
+bubble|The kids are blowing bubbles.|아이들이 비눗방울을 불고 있어요.
+build|Let's build a sandcastle.|모래성을 짓자.
+building|That building is very tall.|저 건물은 아주 높아요.
+burn|Be careful! You can burn your hand.|조심해! 손을 데일 수 있어.
+busy|My mom is busy today.|엄마는 오늘 바쁘세요.
+button|Press the red button.|빨간 버튼을 누르세요.
+cage|The bird is in the cage.|새가 새장 안에 있어요.
+calendar|Look at the calendar.|달력을 보세요.
+call|I will call you tonight.|오늘 밤에 전화할게.
+camera|I take pictures with my camera.|나는 카메라로 사진을 찍어요.
+camp|We went to summer camp.|우리는 여름 캠프에 갔어요.
+candle|There are ten candles on the cake.|케이크 위에 초가 열 개 있어요.
+card|I made a birthday card.|나는 생일 카드를 만들었어요.
+care|Take good care of your dog.|네 개를 잘 돌봐.
+careful|Be careful on the stairs.|계단에서 조심해요.
+carry|Can you carry this box?|이 상자를 옮겨 줄 수 있니?
+castle|The king lives in a castle.|왕은 성에 살아요.
+cave|Bats live in the cave.|박쥐는 동굴에 살아요.
+ceiling|There is a spider on the ceiling.|천장에 거미가 있어요.
+center|The park is in the center of the city.|공원은 도시 중심에 있어요.
+change|Leaves change color in fall.|가을에는 나뭇잎 색깔이 바뀌어요.
+cheap|This pen is cheap.|이 펜은 싸요.
+check|Check your answers.|답을 확인하세요.
+chopsticks|I eat noodles with chopsticks.|나는 젓가락으로 국수를 먹어요.
+choose|Choose one color.|색깔 하나를 고르세요.
+circle|Draw a circle.|동그라미를 그리세요.
+classroom|Our classroom is on the second floor.|우리 교실은 2층에 있어요.
+clever|The fox is clever.|여우는 영리해요.
+climate|The climate here is warm.|이곳의 기후는 따뜻해요.
+club|I joined the science club.|나는 과학 동아리에 가입했어요.
+coach|Our coach is very strict.|우리 코치님은 아주 엄격하세요.
+collect|I collect stamps.|나는 우표를 모아요.
+comic book|I like to read comic books.|나는 만화책 읽는 것을 좋아해요.
+company|My dad works for a big company.|우리 아빠는 큰 회사에서 일하세요.
+contest|I won the singing contest.|나는 노래 대회에서 우승했어요.
+corner|The store is on the corner.|가게는 모퉁이에 있어요.
+cost|How much does it cost?|그거 얼마예요?
+count|Can you count to ten?|열까지 셀 수 있니?
+couple|A couple is dancing.|한 커플이 춤을 추고 있어요.
+course|I took a swimming course.|나는 수영 강좌를 들었어요.
+cover|Cover your mouth when you cough.|기침할 때 입을 가리세요.
+crazy|He is crazy about soccer.|그는 축구에 푹 빠져 있어요.
+cross|Cross the street carefully.|조심해서 길을 건너요.
+crowd|There is a big crowd at the stadium.|경기장에 사람들이 많이 모여 있어요.
+curious|Cats are curious animals.|고양이는 호기심이 많은 동물이에요.
+curtain|Open the curtain, please.|커튼을 열어 주세요.
+cut|Cut the cake into pieces.|케이크를 조각으로 자르세요.
+cycle|We cycle to the park on Sundays.|우리는 일요일마다 자전거를 타고 공원에 가요.
+dangerous|Playing on the road is dangerous.|도로에서 노는 것은 위험해요.
+date|What's the date today?|오늘이 며칠이에요?
+dead|The plant is dead.|그 식물은 죽었어요.
+dear|Dear Grandma, I miss you.|사랑하는 할머니, 보고 싶어요.
+decide|I can't decide what to eat.|무엇을 먹을지 정하지 못하겠어요.
+deep|The lake is very deep.|그 호수는 아주 깊어요.
+delicious|This soup is delicious.|이 수프는 맛있어요.
+dentist|I go to the dentist twice a year.|나는 1년에 두 번 치과에 가요.
+diary|I write in my diary every night.|나는 매일 밤 일기를 써요.
+die|Plants die without water.|식물은 물이 없으면 죽어요.
+different|We are different, but we are friends.|우리는 다르지만 친구예요.
+dig|The dog likes to dig holes.|그 개는 구멍 파는 것을 좋아해요.
+dirt|There is dirt on your shoes.|네 신발에 흙이 묻었어.
+discover|Let's discover new places.|새로운 곳을 발견하자.
+dive|He can dive into the pool.|그는 수영장에 다이빙할 수 있어요.
+divide|Divide the pizza into four pieces.|피자를 네 조각으로 나누세요.
+dream|I had a strange dream.|나는 이상한 꿈을 꿨어요.
+drive|My mom can drive a truck.|우리 엄마는 트럭을 운전할 수 있어요.
+drop|Don't drop the eggs.|달걀을 떨어뜨리지 마.
+dry|My hair is dry now.|이제 내 머리가 말랐어요.
+during|Don't talk during the movie.|영화 보는 동안 떠들지 마세요.
+each|Each student has a book.|학생마다 책을 한 권씩 가지고 있어요.
+early|I get up early.|나는 일찍 일어나요.
+earth|The earth is round.|지구는 둥글어요.
+east|The sun rises in the east.|해는 동쪽에서 떠요.
+edge|Don't stand on the edge.|가장자리에 서지 마세요.
+end|This is the end of the story.|이것이 이야기의 끝이에요.
+enjoy|Enjoy your meal!|맛있게 드세요!
+enough|I have enough money.|나는 돈이 충분해요.
+enter|Please enter the room quietly.|조용히 방에 들어오세요.
+even|Even my dad can't do it.|우리 아빠조차 그걸 못 해요.
+event|The school event is on Friday.|학교 행사는 금요일이에요.
+every|I read books every day.|나는 매일 책을 읽어요.
+everyone|Everyone likes her.|모두가 그녀를 좋아해요.
+example|Can you give me an example?|예를 하나 들어 줄래?
+exercise|I exercise every morning.|나는 매일 아침 운동해요.
+exit|Where is the exit?|출구가 어디예요?
+expensive|This bag is too expensive.|이 가방은 너무 비싸요.
+explain|Can you explain it again?|그것을 다시 설명해 줄래요?
+fail|Don't be afraid to fail.|실패를 두려워하지 마.
+fair|That's not fair!|그건 불공평해!
+famous|She is a famous singer.|그녀는 유명한 가수예요.
+fan|Turn on the fan. It's hot.|선풍기를 켜. 더워.
+feel|I feel happy today.|나는 오늘 기분이 좋아요.
+festival|We went to the snow festival.|우리는 눈 축제에 갔어요.
+few|I have a few friends here.|나는 여기에 친구가 몇 명 있어요.
+field|The cows are in the field.|소들이 들판에 있어요.
+fight|Don't fight with your brother.|동생이랑 싸우지 마.
+fill|Fill the glass with water.|컵에 물을 채우세요.
+finally|Finally, we arrived home.|마침내 우리는 집에 도착했어요.
+finish|Finish your homework first.|숙제부터 끝내렴.
+fire|The fire is very hot.|불은 아주 뜨거워요.
+fix|My dad can fix my bike.|우리 아빠는 내 자전거를 고칠 수 있어요.
+flag|This is the Korean flag.|이것은 한국 국기예요.
+floor|The toys are on the floor.|장난감들이 바닥에 있어요.
+flute|She plays the flute.|그녀는 플루트를 불어요.
+fog|I can't see because of the fog.|안개 때문에 앞이 안 보여요.
+follow|Follow me, please.|저를 따라오세요.
+forest|Many animals live in the forest.|숲에는 많은 동물이 살아요.
+forget|Don't forget your homework.|숙제 잊지 마.
+free|The museum is free today.|오늘은 박물관이 무료예요.
+fresh|These vegetables are fresh.|이 채소들은 신선해요.
+fridge|Put the milk in the fridge.|우유를 냉장고에 넣어요.
+from|I am from Korea.|나는 한국에서 왔어요.
+fruit|I eat fruit every day.|나는 매일 과일을 먹어요.
+future|What do you want to be in the future?|너는 미래에 무엇이 되고 싶니?
+garbage|Take out the garbage, please.|쓰레기 좀 버려 주세요.
+gate|Meet me at the school gate.|학교 정문에서 만나.
+gentle|Be gentle with the baby.|아기를 살살 다뤄요.
+ghost|Do you believe in ghosts?|너는 유령이 있다고 믿니?
+giant|The giant is very tall.|그 거인은 키가 아주 커요.
+glad|I'm glad to see you.|만나서 기뻐요.
+glass|Can I have a glass of milk?|우유 한 잔 주시겠어요?
+globe|Find Korea on the globe.|지구본에서 한국을 찾아보세요.
+goal|He scored a goal!|그가 골을 넣었어요!
+gold|The ring is made of gold.|그 반지는 금으로 만들어졌어요.
+grade|I am in the third grade.|나는 3학년이에요.
+grandparents|I visit my grandparents on holidays.|나는 명절에 조부모님 댁에 가요.
+ground|The ball fell on the ground.|공이 땅에 떨어졌어요.
+group|Let's make groups of four.|네 명씩 모둠을 만들자.
+grow|Plants grow in the sun.|식물은 햇빛을 받고 자라요.
+guess|Guess what I have.|내가 뭘 가졌는지 맞혀 봐.
+guest|We have a guest today.|오늘은 손님이 오세요.
+gym|We play basketball in the gym.|우리는 체육관에서 농구를 해요.
+habit|Reading is a good habit.|독서는 좋은 습관이에요.
+half|I ate half of the cake.|나는 케이크의 절반을 먹었어요.
+hall|Don't run in the hall.|복도에서 뛰지 마세요.
+happen|What happened to you?|무슨 일이 있었니?
+health|Sleep is important for your health.|잠은 건강에 중요해요.
+healthy|Eat healthy food.|건강한 음식을 먹어요.
+heat|The heat of the sun is strong.|햇볕의 열기가 강해요.
+hero|My dad is my hero.|우리 아빠는 나의 영웅이에요.
+hide|Let's hide behind the tree.|나무 뒤에 숨자.
+history|I like history class.|나는 역사 수업을 좋아해요.
+hobby|My hobby is drawing.|내 취미는 그림 그리기예요.
+hold|Hold my hand.|내 손을 잡아.
+hole|There is a hole in my sock.|내 양말에 구멍이 났어요.
+holiday|Tomorrow is a holiday.|내일은 휴일이에요.
+hope|I hope you get well soon.|빨리 낫기를 바라.
+hour|I study for one hour.|나는 한 시간 동안 공부해요.
+hug|Give me a hug.|나를 안아 줘.
+human|Humans need water to live.|인간은 살기 위해 물이 필요해요.
+hundred|There are a hundred people here.|여기에 사람이 백 명 있어요.
+hurry|Hurry up! We're late.|서둘러! 우리 늦었어.
+hurt|My knee hurts.|무릎이 아파요.
+idea|That's a good idea!|그거 좋은 생각이야!
+if|If it rains, we will stay home.|비가 오면 우리는 집에 있을 거예요.
+ill|She is ill in bed.|그녀는 아파서 누워 있어요.
+important|Breakfast is important.|아침 식사는 중요해요.
+inside|Let's play inside.|안에서 놀자.
+insect|An ant is an insect.|개미는 곤충이에요.
+into|The frog jumped into the water.|개구리가 물속으로 뛰어들었어요.
+invite|I want to invite you to my party.|너를 내 파티에 초대하고 싶어.
+island|Jeju is a beautiful island.|제주는 아름다운 섬이에요.
+job|What is your dad's job?|너희 아빠 직업이 뭐니?
+join|Can I join you?|나도 같이 해도 돼?
+joke|He told a funny joke.|그는 웃긴 농담을 했어요.
+journey|We had a long journey.|우리는 긴 여행을 했어요.
+jungle|Tigers live in the jungle.|호랑이는 정글에 살아요.
+just|I just got home.|나는 막 집에 왔어요.
+keep|Keep your room clean.|방을 깨끗하게 유지해요.
+kill|Don't kill the bugs.|벌레를 죽이지 마.
+knock|Please knock before you come in.|들어오기 전에 노크해 주세요.
+ladder|He climbed the ladder.|그는 사다리를 올라갔어요.
+lake|We went fishing at the lake.|우리는 호수에 낚시하러 갔어요.
+land|The plane will land soon.|비행기가 곧 착륙할 거예요.
+language|English is a world language.|영어는 세계 언어예요.
+large|An elephant is a large animal.|코끼리는 큰 동물이에요.
+late|Don't be late for school.|학교에 늦지 마.
+later|See you later!|나중에 봐!
+lazy|My cat is lazy.|우리 고양이는 게을러요.
+learn|I want to learn Chinese.|나는 중국어를 배우고 싶어요.
+leave|We leave home at eight.|우리는 여덟 시에 집을 나서요.
+lesson|I have a piano lesson today.|나는 오늘 피아노 수업이 있어요.
+let|Let me help you.|내가 도와줄게.
+letter|I wrote a letter to my friend.|나는 친구에게 편지를 썼어요.
+lie|Don't lie to me.|나한테 거짓말하지 마.
+life|Life is beautiful.|삶은 아름다워요.
+line|Stand in line, please.|줄을 서 주세요.
+list|Make a shopping list.|장보기 목록을 만들어요.
+little|I have a little sister.|나는 여동생이 있어요.
+live|Where do you live?|너는 어디에 사니?
+lose|Don't lose your key.|열쇠를 잃어버리지 마.
+loud|The music is too loud.|음악이 너무 시끄러워요.
+lucky|Today is my lucky day.|오늘은 나의 운 좋은 날이에요.
+machine|This machine makes ice.|이 기계는 얼음을 만들어요.
+magic|The man showed us a magic trick.|그 남자가 우리에게 마술을 보여 줬어요.
+mail|Did I get any mail?|나한테 온 우편물 있어요?
+main|This is the main road.|이것이 큰길이에요.
+manner|Good manners are important.|좋은 예절은 중요해요.
+marry|They will marry next year.|그들은 내년에 결혼할 거예요.
+matter|What's the matter?|무슨 일이야?
+maybe|Maybe it will rain tomorrow.|아마 내일 비가 올 거예요.
+meal|Wash your hands before every meal.|매 식사 전에 손을 씻어요.
+mean|What does this word mean?|이 단어는 무슨 뜻이에요?
+meet|Nice to meet you.|만나서 반가워요.
+meeting|Dad has a meeting today.|아빠는 오늘 회의가 있으세요.
+memory|I have a good memory.|나는 기억력이 좋아요.
+menu|Can I see the menu?|메뉴판 볼 수 있을까요?
+message|I sent you a message.|너에게 메시지를 보냈어.
+middle|Stand in the middle.|가운데에 서세요.
+minute|Wait a minute, please.|잠깐만 기다려 주세요.
+miss|I miss my grandma.|할머니가 보고 싶어요.
+mistake|Everyone makes mistakes.|누구나 실수를 해요.
+mix|Mix red and blue.|빨간색과 파란색을 섞어요.
+model|I made a model airplane.|나는 모형 비행기를 만들었어요.
+moment|Just a moment, please.|잠시만요.
+more|Can I have more milk?|우유 더 주실래요?
+most|Most kids like candy.|대부분의 아이들은 사탕을 좋아해요.
+move|Don't move!|움직이지 마!
+must|You must wear a seat belt.|안전벨트를 꼭 매야 해요.
+nature|I love nature.|나는 자연을 사랑해요.
+need|I need your help.|나는 너의 도움이 필요해.
+neighbor|Our neighbor is very kind.|우리 이웃은 아주 친절해요.
+nest|There are eggs in the nest.|둥지 안에 알이 있어요.
+news|I have good news!|좋은 소식이 있어!
+newspaper|Grandpa reads the newspaper.|할아버지는 신문을 읽으세요.
+noise|Don't make noise.|떠들지 마세요.
+noon|Let's meet at noon.|정오에 만나자.
+north|Seoul is north of Busan.|서울은 부산의 북쪽에 있어요.
+note|I left a note on the table.|나는 탁자 위에 메모를 남겼어요.
+nothing|There is nothing in the box.|상자 안에는 아무것도 없어요.
+ocean|Whales live in the ocean.|고래는 바다에 살아요.
+off|Turn off the light.|불을 꺼요.
+office|My mom's office is downtown.|엄마의 사무실은 시내에 있어요.
+oil|Don't use too much oil.|기름을 너무 많이 쓰지 마세요.
+only|I have only one pencil.|나는 연필이 하나밖에 없어요.
+other|Where is the other sock?|다른 양말 한 짝은 어디 있어요?
+out|Let's go out and play.|밖에 나가서 놀자.
+outside|It is cold outside.|밖은 추워요.
+over|The cow jumped over the moon.|소가 달을 뛰어넘었어요.
+own|I have my own room.|나는 내 방이 있어요.
+page|Open your book to page ten.|책 10쪽을 펴세요.
+paint|Let's paint the wall.|벽을 칠하자.
+pair|I need a new pair of shoes.|나는 새 신발 한 켤레가 필요해요.
+palace|We visited an old palace.|우리는 옛 궁전을 방문했어요.
+parade|We watched the parade.|우리는 퍼레이드를 구경했어요.
+part|This is my favorite part.|여기가 내가 가장 좋아하는 부분이에요.
+pass|Pass me the ball.|나에게 공을 패스해.
+past|In the past, people had no phones.|옛날에는 사람들에게 전화기가 없었어요.
+path|Follow the path to the lake.|길을 따라 호수로 가세요.
+pay|I will pay for it.|내가 낼게.
+peace|We want peace.|우리는 평화를 원해요.
+pencil case|My pencil case is full of pens.|내 필통은 펜으로 가득해요.
+perfect|Your English is perfect.|네 영어는 완벽해.
+pick|Pick a card.|카드를 하나 고르세요.
+picnic|Let's go on a picnic.|소풍 가자.
+piece|Can I have a piece of cake?|케이크 한 조각 먹어도 돼요?
+place|This is a nice place.|여기는 좋은 곳이에요.
+plan|What's your plan for today?|오늘 계획이 뭐야?
+planet|We live on planet Earth.|우리는 지구라는 행성에 살아요.
+plant|I plant flowers in the garden.|나는 정원에 꽃을 심어요.
+plate|Put the cookies on the plate.|쿠키를 접시에 담아요.
+player|He is a soccer player.|그는 축구 선수예요.
+pocket|I have a coin in my pocket.|내 주머니에 동전이 있어요.
+point|Don't point at people.|사람을 손가락으로 가리키지 마세요.
+police|Call the police!|경찰을 불러요!
+polite|Be polite to older people.|어른들께 공손하게 해요.
+poor|The poor dog is hungry.|불쌍한 개가 배고파해요.
+popular|She is popular at school.|그녀는 학교에서 인기가 많아요.
+post office|I sent a letter at the post office.|나는 우체국에서 편지를 보냈어요.
+poster|I put a poster on the wall.|나는 벽에 포스터를 붙였어요.
+practice|I practice the piano every day.|나는 매일 피아노를 연습해요.
+prepare|Let's prepare for the test.|시험을 준비하자.
+present|This present is for you.|이 선물은 너를 위한 거야.
+price|What is the price of this bag?|이 가방의 가격이 얼마예요?
+problem|No problem!|문제없어!
+project|We are doing a science project.|우리는 과학 과제를 하고 있어요.
+promise|I promise to be good.|착하게 지낸다고 약속할게요.
+proud|I am proud of you.|나는 네가 자랑스러워.
+puzzle|Let's do a puzzle together.|같이 퍼즐 맞추자.
+question|Can I ask you a question?|질문 하나 해도 될까요?
+quick|Take a quick shower.|빨리 샤워해.
+quiet|Please be quiet in the library.|도서관에서는 조용히 해 주세요.
+quiz|We have a quiz today.|오늘 퀴즈가 있어요.
+race|I won the race!|내가 경주에서 이겼어!
+rainbow|Look at the rainbow!|무지개 좀 봐!
+raincoat|Wear your raincoat today.|오늘은 비옷을 입어.
+ready|Are you ready?|준비됐니?
+real|Is that a real diamond?|그거 진짜 다이아몬드야?
+recycle|We recycle bottles and cans.|우리는 병과 캔을 재활용해요.
+remember|I remember your name.|나는 네 이름을 기억해.
+repeat|Repeat after me.|저를 따라 하세요.
+rest|Let's take a rest.|좀 쉬자.
+return|Please return the book by Friday.|금요일까지 책을 반납해 주세요.
+rich|He is a rich man.|그는 부자예요.
+ride|Can you ride a horse?|너는 말을 탈 수 있니?
+ring|She has a gold ring.|그녀는 금반지가 있어요.
+road|The road is wet.|도로가 젖었어요.
+roof|There is a cat on the roof.|지붕 위에 고양이가 있어요.
+rope|Hold the rope tightly.|밧줄을 꽉 잡아요.
+round|The ball is round.|공은 둥글어요.
+rule|Follow the rules.|규칙을 지키세요.
+safe|It is safe here.|여기는 안전해요.
+same|We are in the same class.|우리는 같은 반이에요.
+sand|The kids are playing in the sand.|아이들이 모래에서 놀고 있어요.
+save|I save money in my piggy bank.|나는 돼지 저금통에 돈을 모아요.
+scary|This movie is scary.|이 영화는 무서워요.
+score|What's the score?|점수가 어떻게 돼?
+season|What's your favorite season?|가장 좋아하는 계절이 뭐니?
+seat|Is this seat free?|이 자리 비어 있어요?
+secret|Can you keep a secret?|비밀 지킬 수 있어?
+send|Send me a picture.|나한테 사진 보내 줘.
+sentence|Read the sentence aloud.|그 문장을 소리 내어 읽으세요.
+shape|What shape is it?|그것은 무슨 모양이에요?
+share|Let's share the cookies.|쿠키를 나눠 먹자.
+shine|The stars shine at night.|별은 밤에 빛나요.
+shopping|Let's go shopping.|쇼핑하러 가자.
+should|You should go to bed now.|너는 이제 자러 가야 해.
+shout|Don't shout in the classroom.|교실에서 소리 지르지 마세요.
+show|Show me your picture.|네 그림을 보여 줘.
+shy|She is shy with new people.|그녀는 낯선 사람 앞에서 수줍어해요.
+sick|I am sick today.|나는 오늘 아파요.
+side|Walk on the right side.|오른쪽으로 걸어요.
+sign|Read the sign.|표지판을 읽어 보세요.
+silver|She won a silver medal.|그녀는 은메달을 땄어요.
+simple|The question is simple.|그 문제는 간단해요.
+since|I have lived here since 2020.|나는 2020년부터 여기에 살았어요.
+size|What size are your shoes?|신발 사이즈가 뭐예요?
+skate|Can you skate?|너는 스케이트를 탈 수 있니?
+ski|We ski in winter.|우리는 겨울에 스키를 타요.
+skin|Her skin is soft.|그녀의 피부는 부드러워요.
+slide|The kids go down the slide.|아이들이 미끄럼틀을 타고 내려가요.
+smell|I smell something good.|좋은 냄새가 나요.
+smart|My dog is very smart.|우리 개는 아주 똑똑해요.
+snowman|Let's make a snowman!|눈사람 만들자!
+so|I was tired, so I went to bed.|나는 피곤해서 잠자리에 들었어요.
+someone|Someone is at the door.|누군가 문 앞에 있어요.
+something|I want something to eat.|나는 뭔가 먹고 싶어요.
+soon|See you soon!|곧 만나!
+sound|I like the sound of the piano.|나는 피아노 소리를 좋아해요.
+south|Birds fly south in winter.|새들은 겨울에 남쪽으로 날아가요.
+space|I want to go to space.|나는 우주에 가고 싶어요.
+special|Today is a special day.|오늘은 특별한 날이에요.
+spend|I spend time with my family.|나는 가족과 시간을 보내요.
+sport|What sport do you like?|어떤 운동을 좋아하니?
+square|A square has four sides.|정사각형은 변이 네 개예요.
+stair|Go up the stairs.|계단으로 올라가세요.
+stamp|I need a stamp for this letter.|이 편지에 붙일 우표가 필요해요.
+start|Let's start the game.|게임을 시작하자.
+stay|Stay here, please.|여기 있어 주세요.
+step|Watch your step.|발밑을 조심하세요.
+stick|The dog is carrying a stick.|개가 막대기를 물고 있어요.
+stone|He threw a stone into the river.|그는 강에 돌을 던졌어요.
+stop|Stop at the red light.|빨간불에는 멈춰요.
+story|Tell me a story.|이야기 하나 해 줘.
+straight|Go straight and turn left.|똑바로 가다가 왼쪽으로 도세요.
+strange|I heard a strange sound.|나는 이상한 소리를 들었어요.
+stupid|It was a stupid mistake.|그건 어리석은 실수였어요.
+subject|What is your favorite subject?|가장 좋아하는 과목이 뭐니?
+subway|I take the subway to school.|나는 지하철을 타고 학교에 가요.
+sure|Are you sure?|확실해?
+surprise|We have a surprise for you.|너를 위한 깜짝 선물이 있어.
+sweet|This candy is sweet.|이 사탕은 달아요.
+swing|Let's play on the swing.|그네 타자.
+symbol|The heart is a symbol of love.|하트는 사랑의 상징이에요.
+take care|Take care of yourself.|몸조심해.
+tape|Fix it with tape.|테이프로 붙여요.
+taste|Taste this soup.|이 수프 맛 좀 봐.
+teach|Can you teach me?|나를 가르쳐 줄래?
+team|Our team won the game.|우리 팀이 경기에서 이겼어요.
+tear|There is a tear in her eye.|그녀의 눈에 눈물이 맺혔어요.
+tell|Tell me your name.|이름을 말해 줘.
+tent|We slept in a tent.|우리는 텐트에서 잤어요.
+test|I have a math test tomorrow.|나는 내일 수학 시험이 있어요.
+textbook|Open your textbook.|교과서를 펴세요.
+than|I am taller than my sister.|나는 언니보다 키가 커요.
+theater|We saw a play at the theater.|우리는 극장에서 연극을 봤어요.
+then|I ate lunch, then I played outside.|나는 점심을 먹고 나서 밖에서 놀았어요.
+thing|What is that thing?|저건 뭐예요?
+think|I think you are right.|네 말이 맞는 것 같아.
+thousand|A thousand people came.|천 명의 사람들이 왔어요.
+through|The train goes through the tunnel.|기차가 터널을 지나가요.
+ticket|I have two movie tickets.|나는 영화표가 두 장 있어요.
+tie|Can you tie your shoes?|신발 끈을 묶을 수 있니?
+tiny|The ant is tiny.|개미는 아주 작아요.
+to|I go to school every day.|나는 매일 학교에 가요.
+toilet|Where is the toilet?|화장실이 어디예요?
+top|Look at the top of the mountain.|산꼭대기를 보세요.
+touch|Don't touch the paint.|페인트를 만지지 마세요.
+tour|We took a tour of the city.|우리는 도시 관광을 했어요.
+tower|The tower is very tall.|그 탑은 아주 높아요.
+traffic|There is a lot of traffic today.|오늘은 교통이 많이 막혀요.
+traffic light|Wait for the green traffic light.|초록 신호등을 기다려요.
+travel|I want to travel around the world.|나는 세계를 여행하고 싶어요.
+treasure|The pirates found the treasure.|해적들이 보물을 찾았어요.
+trip|We went on a trip to Jeju.|우리는 제주로 여행을 갔어요.
+true|Is that true?|그거 사실이야?
+try|Try again!|다시 해 봐!
+turn|It's your turn.|네 차례야.
+twin|She has a twin sister.|그녀는 쌍둥이 자매가 있어요.
+type|What type of music do you like?|어떤 종류의 음악을 좋아하니?
+ugly|The ugly duckling became a swan.|미운 오리 새끼는 백조가 되었어요.
+understand|I don't understand.|이해가 안 돼요.
+uniform|We wear a school uniform.|우리는 교복을 입어요.
+until|Wait until I come back.|내가 돌아올 때까지 기다려.
+use|Can I use your phone?|네 전화기 써도 될까?
+usually|I usually walk to school.|나는 보통 걸어서 학교에 가요.
+vacation|Summer vacation starts next week.|여름 방학이 다음 주에 시작해요.
+vegetable|Eat your vegetables.|채소를 먹으렴.
+visit|I visit my grandma every Sunday.|나는 일요일마다 할머니 댁에 가요.
+voice|She has a beautiful voice.|그녀는 목소리가 아름다워요.
+wait|Please wait here.|여기서 기다려 주세요.
+wall|There is a clock on the wall.|벽에 시계가 걸려 있어요.
+war|War is terrible.|전쟁은 끔찍해요.
+wear|I wear a jacket in fall.|나는 가을에 재킷을 입어요.
+wedding|My aunt's wedding is in May.|이모의 결혼식은 5월이에요.
+well|She sings very well.|그녀는 노래를 아주 잘해요.
+west|The sun sets in the west.|해는 서쪽으로 져요.
+wet|My shoes are wet.|내 신발이 젖었어요.
+wheel|A car has four wheels.|자동차는 바퀴가 네 개예요.
+which|Which one do you want?|어느 것을 원하니?
+while|I listen to music while I study.|나는 공부하는 동안 음악을 들어요.
+whole|I ate the whole pizza.|나는 피자 한 판을 다 먹었어요.
+wide|The river is very wide.|그 강은 아주 넓어요.
+wild|Lions are wild animals.|사자는 야생 동물이에요.
+win|I want to win the game.|나는 경기에서 이기고 싶어요.
+wise|The old man is wise.|그 노인은 현명해요.
+wish|Make a wish!|소원을 빌어!
+with|I go to school with my sister.|나는 언니와 함께 학교에 가요.
+without|I can't live without music.|나는 음악 없이는 살 수 없어요.
+wood|The table is made of wood.|그 탁자는 나무로 만들어졌어요.
+word|What does this word mean?|이 단어는 무슨 뜻이에요?
+work|My dad goes to work by car.|우리 아빠는 차로 출근하세요.
+world|I want to see the world.|나는 세상을 보고 싶어요.
+worry|Don't worry. Be happy.|걱정하지 마. 행복해져.
+wrong|Sorry, that's wrong.|미안하지만, 그건 틀렸어요.
+yard|The dog is playing in the yard.|개가 마당에서 놀고 있어요.
+actor|He is a famous actor.|그는 유명한 배우예요.
+actress|She wants to be an actress.|그녀는 배우가 되고 싶어 해요.
+alarm|My alarm rings at seven.|내 알람은 일곱 시에 울려요.
+angel|You are an angel!|너는 천사야!
+arrow|Follow the arrow.|화살표를 따라가세요.
+astronaut|I want to be an astronaut.|나는 우주비행사가 되고 싶어요.
+backpack|My backpack is heavy.|내 배낭은 무거워요.
+board game|Let's play a board game.|보드게임 하자.
+bone|The dog is eating a bone.|개가 뼈를 먹고 있어요.
+bookstore|I bought a book at the bookstore.|나는 서점에서 책을 샀어요.
+cart|Put the food in the cart.|음식을 카트에 넣어요.
+chess|My grandpa taught me chess.|할아버지가 나에게 체스를 가르쳐 주셨어요.
+cinema|Let's go to the cinema.|영화관에 가자.
+cliff|Don't go near the cliff.|절벽 가까이 가지 마세요.
+clown|The clown has a red nose.|광대는 코가 빨개요.
+cotton|This shirt is made of cotton.|이 셔츠는 면으로 만들어졌어요.
+cowboy|The cowboy rides a horse.|카우보이가 말을 타요.
+crown|The king wears a gold crown.|왕은 금관을 써요.
+cushion|Sit on the cushion.|쿠션 위에 앉아요.
+desert|It is very hot in the desert.|사막은 아주 더워요.
+diamond|The diamond is shiny.|다이아몬드는 반짝여요.
+drawer|My socks are in the drawer.|내 양말은 서랍 안에 있어요.
+earring|She is wearing pretty earrings.|그녀는 예쁜 귀걸이를 하고 있어요.
+envelope|Put the letter in the envelope.|편지를 봉투에 넣어요.
+fairy|The fairy has small wings.|요정은 작은 날개가 있어요.
+feather|The bird lost a feather.|새가 깃털 하나를 잃었어요.
+fence|The dog jumped over the fence.|개가 울타리를 뛰어넘었어요.
+fireworks|We watched the fireworks.|우리는 불꽃놀이를 봤어요.
+flashlight|I need a flashlight in the dark.|어두운 곳에서는 손전등이 필요해요.
+frame|Put the photo in a frame.|사진을 액자에 넣어요.
+fur|The cat has soft fur.|고양이는 털이 부드러워요.
+hammer|Dad hit the nail with a hammer.|아빠가 망치로 못을 박으셨어요.
+helmet|Wear a helmet when you ride a bike.|자전거를 탈 때는 헬멧을 써요.
+hiking|We go hiking on weekends.|우리는 주말마다 하이킹을 가요.
+horn|The car horn is loud.|자동차 경적이 시끄러워요.
+ice|Put some ice in my juice.|내 주스에 얼음 좀 넣어 줘.
+jar|There are cookies in the jar.|병 안에 쿠키가 있어요.
+jeans|I like to wear jeans.|나는 청바지 입는 것을 좋아해요.
+jelly|I love grape jelly.|나는 포도 젤리를 정말 좋아해요.
+jewel|The queen has many jewels.|여왕은 보석이 많아요.
+lamb|The lamb is following its mother.|새끼 양이 엄마를 따라가요.
+lantern|We made paper lanterns.|우리는 종이 랜턴을 만들었어요.
+lock|Lock the door, please.|문을 잠가 주세요.
+magnet|A magnet can pick up nails.|자석은 못을 끌어당길 수 있어요.
+medicine|Take this medicine after meals.|식후에 이 약을 드세요.
+milkshake|I'd like a chocolate milkshake.|초콜릿 밀크셰이크 주세요.
+mitten|I lost my mitten.|나는 벙어리장갑을 잃어버렸어요.
+needle|Grandma sews with a needle.|할머니는 바늘로 바느질을 하세요.
+nut|Squirrels eat nuts.|다람쥐는 견과류를 먹어요.
+pajamas|Put on your pajamas.|잠옷을 입으렴.
+pan|Mom is cooking eggs in a pan.|엄마가 팬에 달걀을 요리하고 계세요.
+pencil sharpener|Can I use your pencil sharpener?|네 연필깎이 써도 돼?
+pillow|My pillow is soft.|내 베개는 푹신해요.
+pirate|The pirate has a big ship.|해적은 큰 배를 가지고 있어요.
+pot|Put the flower in the pot.|꽃을 화분에 심어요.
+purse|My mom's purse is red.|엄마의 핸드백은 빨간색이에요.
+rocket|The rocket flew into space.|로켓이 우주로 날아갔어요.
+sail|We sail on the sea.|우리는 바다를 항해해요.
+scarf|Wear a scarf. It's cold.|목도리를 둘러. 추워.
+seed|Plant the seed in the ground.|씨앗을 땅에 심어요.
+shell|I found a shell on the beach.|나는 해변에서 조개껍데기를 주웠어요.
+shelf|The books are on the shelf.|책이 선반 위에 있어요.
+sled|We rode a sled down the hill.|우리는 썰매를 타고 언덕을 내려갔어요.
+smoke|I see smoke from the chimney.|굴뚝에서 연기가 나요.
+sneakers|I bought new sneakers.|나는 새 운동화를 샀어요.
+soldier|The soldier is brave.|그 군인은 용감해요.
+spaceship|The spaceship landed on the moon.|우주선이 달에 착륙했어요.
+stage|She is singing on the stage.|그녀가 무대에서 노래하고 있어요.
+sticker|I put a sticker on my notebook.|나는 공책에 스티커를 붙였어요.
+sweater|Grandma made me a sweater.|할머니가 나에게 스웨터를 떠 주셨어요.
+tablet|I read books on my tablet.|나는 태블릿으로 책을 읽어요.
+teddy bear|I sleep with my teddy bear.|나는 곰 인형을 안고 자요.
+tire|The bike has a flat tire.|자전거 타이어에 바람이 빠졌어요.
+trash can|Put it in the trash can.|그것을 쓰레기통에 넣어요.
+trophy|Our team got a trophy.|우리 팀이 트로피를 받았어요.
+trumpet|He plays the trumpet.|그는 트럼펫을 불어요.
+tunnel|The car went into the tunnel.|자동차가 터널 안으로 들어갔어요.
+vase|There are roses in the vase.|꽃병에 장미가 꽂혀 있어요.
+village|I live in a small village.|나는 작은 마을에 살아요.
+volcano|The volcano is smoking.|화산에서 연기가 나고 있어요.
+wallet|I lost my wallet.|나는 지갑을 잃어버렸어요.
+waterfall|The waterfall is beautiful.|그 폭포는 아름다워요.
+witch|The witch rides a broom.|마녀는 빗자루를 타요.
+wizard|The wizard can do magic.|마법사는 마법을 부릴 수 있어요.
+worm|The bird caught a worm.|새가 벌레를 잡았어요.
+yo-yo|Can you play with a yo-yo?|너는 요요를 할 수 있니?
+zipper|My zipper is stuck.|내 지퍼가 걸렸어요.
+cheerful|She is always cheerful.|그녀는 항상 쾌활해요.
+excited|I am excited about the trip.|나는 여행 때문에 신이 나요.
+nervous|I feel nervous before tests.|나는 시험 전에 긴장돼요.
+bored|I am bored. Let's play.|심심해. 놀자.
+worried|Mom is worried about me.|엄마가 나를 걱정하세요.
+lonely|The old dog looks lonely.|그 늙은 개는 외로워 보여요.
+upset|He is upset about the game.|그는 경기 때문에 속상해요.
+surprised|I was surprised by the gift.|나는 선물에 깜짝 놀랐어요.
+scared|The kitten is scared.|새끼 고양이가 겁을 먹었어요.
+friendly|Our new teacher is friendly.|새로 오신 선생님은 친근하세요.
+honest|Be honest with me.|나에게 솔직하게 말해.
+noisy|The classroom is noisy.|교실이 시끄러워요.
+fantastic|The show was fantastic!|그 쇼는 환상적이었어요!
+terrible|The weather is terrible today.|오늘 날씨가 끔찍해요.
+awesome|Your drawing is awesome!|네 그림 정말 멋지다!
+amazing|The magic show was amazing.|마술 쇼는 놀라웠어요.
+sharp|The knife is sharp.|칼이 날카로워요.
+salty|The soup is too salty.|수프가 너무 짜요.
+sour|Lemons are sour.|레몬은 셔요.
+spicy|Kimchi is spicy.|김치는 매워요.
+bitter|This medicine is bitter.|이 약은 써요.
+yummy|This cake is yummy!|이 케이크 정말 맛있어!
+smooth|The stone is smooth.|그 돌은 매끄러워요.
+rough|The tree bark is rough.|나무껍질은 거칠어요.
+crowded|The bus is crowded.|버스가 붐벼요.
+comfortable|This sofa is comfortable.|이 소파는 편안해요.
+narrow|The street is narrow.|그 길은 좁아요.
+thick|This book is thick.|이 책은 두꺼워요.
+loose|My tooth is loose.|내 이가 흔들려요.
+tight|These shoes are too tight.|이 신발은 너무 꽉 껴요.
+asleep|The baby is asleep.|아기가 잠들었어요.
+awake|Are you still awake?|아직 안 자니?
+alive|The fish is still alive.|물고기가 아직 살아 있어요.
+absent|Tom is absent today.|톰은 오늘 결석했어요.
+correct|Your answer is correct.|네 답이 맞아.
+excellent|Excellent work!|아주 잘했어요!

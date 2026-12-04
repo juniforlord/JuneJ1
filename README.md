@@ -16,10 +16,12 @@ Settings → Pages → Branch: `main`, 폴더: `/ (root)` → Save
 | `index.html`, `words.json`, `sw.js`, `manifest.webmanifest`, `icons/`, `fonts/` | **설치형 앱** (Pages로 나가는 파일, `src/`에서 만들어짐) |
 | `src/index.html` | **원본**. claude.ai 웹 버전과 같은 파일 (Google Fonts 사용, Claude 목소리·계정 저장 지원) |
 | `src/data/l1~l5.txt` | 단어 원본: 한 줄에 `영어|뜻|그림 이모지` |
+| `src/data/ex1~ex5.txt` | 예문 원본: 한 줄에 `영어|예문|예문 해석` (단어마다 1개) |
 | `src/build_words.py` | 단어 원본 → `words.json` |
 | `src/make_app.py` | `src/index.html` → 설치형 앱 `index.html` |
 | `audio/*.mp3` | 단어 3,093개 녹음 발음 (설치형 앱에서 사용, 약 13MB) |
-| `src/make_audio.py` | 단어 발음 mp3 만들기 (새 단어를 추가했을 때) |
+| `audio/ex/*.mp3` | 예문 3,093개 녹음 (약 25MB) |
+| `src/make_audio.py` | 단어·예문 발음 mp3 만들기 (새 단어나 예문을 추가했을 때) |
 | `src/subset_fonts.py` | 앱 안 글꼴 다시 만들기 (새 한글 글자가 생겼을 때만) |
 
 claude.ai 웹 버전: https://claude.ai/artifact/4SW1vRrNGg3ySqQe1g35wM
@@ -27,9 +29,9 @@ claude.ai 웹 버전: https://claude.ai/artifact/4SW1vRrNGg3ySqQe1g35wM
 ## 고치는 순서
 1. 화면·기능은 `src/index.html`, 단어는 `src/data/*.txt`를 고친다
    - 단어는 **파일 끝에 추가**하고 기존 줄 순서는 바꾸지 않기 (바꾸면 이미 배운 기록이 다른 단어를 가리킴)
-2. `python3 src/build_words.py` (단어를 고쳤을 때)
+2. `python3 src/build_words.py` (단어나 예문을 고쳤을 때)
 3. `python3 src/make_app.py`
-4. (단어를 추가했다면) `python3 src/make_audio.py <목소리 파일>` — 새 단어 발음만 만들어요
+4. (단어를 추가했다면) `python3 src/make_audio.py <목소리 파일>` — 없는 단어·예문 발음만 만들어요 (예문을 고쳤다면 `audio/ex/`의 그 파일을 지우고 실행)
 5. (새 한글 글자가 생겼다면) `python3 src/subset_fonts.py`
 6. `sw.js`의 `VERSION`을 올린다 (예: `voca10-v1` → `voca10-v2`) — 이래야 설치된 기기가 새 버전을 받아요
 7. 커밋·푸시 → 1~2분 뒤 Pages에 반영, 설치된 앱은 인터넷 연결 상태로 **두 번째로 열 때** 새 화면
