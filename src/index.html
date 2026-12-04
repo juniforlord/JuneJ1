@@ -322,7 +322,7 @@ body.focus .tabs{display:none}body.focus .app{padding-bottom:0}
     <div class="pad set">
       <div class="card set">
         <div><b>하루 학습량</b><div class="seg" id="s-n" style="margin-top:6px"></div></div>
-        <div><b>발음 목소리</b><div class="seg" id="s-voice" style="margin-top:6px"></div><p class="mute" style="font-size:14px;margin:6px 0 0" id="s-vnote"></p></div>
+        <div><b>발음 목소리</b><div class="seg" id="s-voice" style="margin-top:6px"></div><p class="mute" style="font-size:14px;margin:6px 0 0" id="s-vnote"></p><div id="s-wv" style="margin-top:10px"></div></div>
         <div><b>카드가 나오면 자동으로 읽기</b><div class="seg" id="s-auto" style="margin-top:6px"></div></div>
         <div><b>철자 맞추기 문제</b><div class="seg" id="s-spell" style="margin-top:6px"></div></div>
       </div>
@@ -384,7 +384,7 @@ const dayNo=(d=new Date())=>Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.g
 const today=()=>dayNo();
 const dlabel=d=>{const x=new Date(d*864e5);return `${x.getUTCMonth()+1}/${x.getUTCDate()}`};
 // ---------- 상태 ----------
-const fresh=()=>({v:1,pos:0,daily:10,voice:'auto',auto:true,spell:true,xp:0,streak:0,best:0,last:-1,days:{},srs:{},lesson:null,lessons:0,qn:0,qr:0,hist:[],updated:0});
+const fresh=()=>({v:1,pos:0,daily:10,voice:'auto',auto:true,spell:true,xp:0,streak:0,best:0,last:-1,days:{},srs:{},lesson:null,lessons:0,qn:0,qr:0,hist:[],vname:'',updated:0});
 const LS='voca10-progress';
 function loadLocal(){try{const t=localStorage.getItem(LS);return t?JSON.parse(t):null}catch(e){return null}}
 let docRef=null,tts=null,dict=null,saving=false,dirty=false,saveTimer=0,cloud='local';
@@ -392,13 +392,43 @@ function save(){S.updated=Date.now();try{localStorage.setItem(LS,JSON.stringify(
 async function flush(){if(!docRef||saving||!dirty)return;saving=true;dirty=false;try{await docRef.set(JSON.parse(JSON.stringify(S)));cloud='cloud'}catch(e){cloud=e&&e.code==='invalid_argument'?'local':'retry';if(cloud==='retry')dirty=true}saving=false;saveNote();if(dirty)saveTimer=setTimeout(flush,3000)}
 function saveNote(){const t=cloud==='cloud'?'☁️ 진행 상황이 내 계정에 저장돼요 (나만 볼 수 있어요)':cloud==='retry'?'저장이 잠시 늦어지고 있어요. 다시 시도할게요.':(IS_APP?'💾 진행 상황이 이 기기에 저장돼요 (인터넷 없이도 사용 가능)':'💾 진행 상황이 이 기기의 브라우저에 저장돼요');$('#h-save').textContent=t;$('#s-save').textContent=t}
 // ---------- 발음 ----------
-let enVoice=null;
-function pickVoice(){if(!('speechSynthesis' in window))return;const vs=speechSynthesis.getVoices();enVoice=vs.find(v=>/en[-_]US/i.test(v.lang)&&/Google|Samantha|Aria|Jenny/i.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}
-if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
+let enVoice=null,enVoices=[],curU=null,brokenV='',lastV='',spokeOnce=false,hinted=false,unlocked=false;
+const HAS_SS='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+// 아이폰·맥의 장난감 목소리(소리가 이상하거나 안 나는 것)는 빼고 고른다
+const BADV=/Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Deranged|Good News|Hysterical|Jester|Junior|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Ralph|Fred|Kathy|Grandma|Grandpa|Rocko|Shelley|Flo|Eddy|Reed|Sandy|Novelty/i;
+const GOODV=/Samantha|Alex|Allison|Ava|Susan|Nicky|Tom|Daniel|Karen|Moira|Serena|Google US English|Google UK English|Aria|Jenny|Zira|Guy|Ana/i;
+function pickVoice(){
+  if(!HAS_SS)return;let vs=[];try{vs=speechSynthesis.getVoices()||[]}catch(e){}
+  enVoices=vs.filter(v=>/^en([-_]|$)/i.test(v.lang)&&!BADV.test(v.name));
+  const us=enVoices.filter(v=>/en[-_]US/i.test(v.lang));
+  const want=S&&S.vname?enVoices.find(v=>v.name===S.vname):null;
+  enVoice=want||us.find(v=>GOODV.test(v.name)&&v.localService!==false)||us.find(v=>v.localService)||us[0]||enVoices.find(v=>GOODV.test(v.name))||enVoices[0]||null;
+  if(view==='set'&&$('#s-wv'))renderVoices();
+}
+if(HAS_SS){pickVoice();try{speechSynthesis.addEventListener('voiceschanged',pickVoice)}catch(e){speechSynthesis.onvoiceschanged=pickVoice}setTimeout(pickVoice,700);setTimeout(pickVoice,2500)}
+// 아이폰·아이패드는 손가락으로 처음 누를 때 소리를 "깨워" 두어야 이후 소리가 난다
+function unlockSpeech(){if(unlocked||!HAS_SS)return;unlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;u.lang='en-US';speechSynthesis.speak(u)}catch(e){}}
+['touchend','pointerup','click','keydown'].forEach(ev=>addEventListener(ev,unlockSpeech,true));
+// 앱을 내렸다 다시 열면 멈춰 있는 경우가 있어 정리한다
+document.addEventListener('visibilitychange',()=>{if(HAS_SS&&document.visibilityState==='visible'){try{speechSynthesis.cancel()}catch(e){}}});
+function soundHint(){if(hinted||spokeOnce)return;hinted=true;toast('소리가 안 나면: 무음 모드 끄기 · 음량 올리기 · 설정 → 소리 테스트')}
+function webSay(text,slow,noVoice){
+  if(!HAS_SS){soundHint();return}
+  const ss=speechSynthesis,u=new SpeechSynthesisUtterance(text);
+  if(enVoice&&enVoice.name===brokenV)noVoice=true;
+  if(enVoice&&!noVoice){u.voice=enVoice;u.lang=enVoice.lang}else u.lang='en-US';
+  u.rate=slow?0.6:0.9;u.pitch=1;u.volume=1;curU=u; // curU: 크롬에서 말하는 중에 지워지지 않게 붙잡아 둔다
+  let started=false;
+  u.onstart=()=>{started=true;spokeOnce=true;lastV=u.voice?u.voice.name:'기기 기본 목소리';if(noVoice&&enVoice&&!S.vname)brokenV=enVoice.name};
+  u.onerror=e=>{if(curU!==u||started||['interrupted','canceled'].includes(e.error))return;if(!noVoice&&enVoice)webSay(text,slow,true);else soundHint()};
+  const go=()=>{if(curU!==u)return;try{ss.resume()}catch(e){}try{ss.speak(u)}catch(e){soundHint()}};
+  if(ss.speaking||ss.pending){ss.cancel();setTimeout(go,90)}else go();
+  // 목소리를 골랐는데 시작이 안 되면 기본 목소리로 한 번 더
+  setTimeout(()=>{if(curU!==u||started||ss.speaking)return;if(!noVoice&&enVoice){ss.cancel();webSay(text,slow,true)}else soundHint()},1600);
+}
 async function say(text,slow){
   if(tts&&S.voice!=='browser'){try{await tts.speak(text,{language:'en',rate:slow?0.7:0.95});return}catch(e){if(e&&e.code==='not_granted'){tts=null;renderSet()}if(S.voice==='claude'&&e&&e.code!=='rate_limited')return}}
-  if(!('speechSynthesis' in window))return toast('이 기기에서는 소리를 낼 수 없어요');
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';if(enVoice)u.voice=enVoice;u.rate=slow?0.55:0.85;speechSynthesis.speak(u);
+  webSay(text,slow);
 }
 // ---------- 말하기 ----------
 let heardCb=null,heardTimer=0;
@@ -451,7 +481,7 @@ function go(t){
   if(t==='review'){const d=dueList().slice(0,20);if(!d.length){toast('오늘은 복습할 단어가 없어요 😊');return}return startQuiz(d,'review')}
   view=t;show(t);RENDER[t]();renderNav();
 }
-function show(v,focus){$$('.view').forEach(e=>e.classList.toggle('on',e.id==='v-'+v));document.body.classList.toggle('focus',!!focus);window.scrollTo(0,0);if(!focus&&'speechSynthesis' in window)speechSynthesis.cancel()}
+function show(v,focus){$$('.view').forEach(e=>e.classList.toggle('on',e.id==='v-'+v));document.body.classList.toggle('focus',!!focus);window.scrollTo(0,0);if(!focus&&HAS_SS){try{speechSynthesis.cancel()}catch(e){}}}
 // ---------- 홈 ----------
 function renderHome(){
   const L=todayLesson(),cl=curLevel();
@@ -657,8 +687,20 @@ function renderSet(){
   seg($('#s-voice'),tts?[['auto','자동'],['claude','Claude 목소리'],['browser','기기 목소리']]:[['auto','기본 목소리']],tts?S.voice:'auto',v=>{S.voice=v;save();renderSet();say('Hello! Nice to meet you.')});
   seg($('#s-auto'),[['1','켜기'],['0','끄기']],S.auto?'1':'0',v=>{S.auto=v==='1';save();renderSet()});
   seg($('#s-spell'),[['1','넣기'],['0','빼기']],S.spell!==false?'1':'0',v=>{S.spell=v==='1';save();renderSet()});
+  renderVoices();
   $('#s-vnote').textContent=tts?'자동: Claude 목소리를 먼저 쓰고, 안 될 때 기기 목소리로 읽어요.':'지금은 기기(브라우저) 목소리로 읽어요.';
   renderApp();saveNote();
+}
+function renderVoices(){
+  const el=$('#s-wv');if(!el)return;
+  if(!HAS_SS){el.innerHTML='<p class="mute" style="font-size:14px;margin:0">이 기기(브라우저)는 소리 읽기를 지원하지 않아요. 아이폰·아이패드는 Safari, 안드로이드는 Chrome에서 열어 주세요.</p>';return}
+  const opts=['<option value="">자동으로 고르기'+(enVoice&&!S.vname?' ('+esc(enVoice.name)+')':'')+'</option>'].concat(enVoices.map(v=>`<option value="${esc(v.name)}" ${S.vname===v.name?'selected':''}>${esc(v.name)} · ${esc(v.lang)}${v.localService===false?' (인터넷)':''}</option>`));
+  el.innerHTML=`<label style="display:grid;gap:6px;font-weight:700">기기 영어 목소리 <select id="s-vsel" style="min-height:48px;font:inherit;font-size:16px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)">${opts.join('')}</select></label>
+  <button class="btn sm ghost" id="s-vtest" style="margin-top:10px">🔊 소리 테스트 (Hello, apple!)</button>
+  <p class="mute" id="s-vres" style="font-size:14px;margin:8px 0 0">영어 목소리 ${enVoices.length}개를 찾았어요.${enVoices.length?'':' 목소리 목록이 늦게 뜨는 기기도 있어요. 잠시 후 다시 열어 보세요.'}</p>
+  <p class="mute" style="font-size:13px;margin:6px 0 0">소리가 안 나면 ① 아이폰 옆 무음 스위치 끄기(주황색이 안 보이게) ② 음량 버튼 올리기 ③ 블루투스 이어폰 연결 확인 ④ 위에서 다른 목소리 고르기를 해 보세요.</p>`;
+  $('#s-vsel').onchange=e=>{S.vname=e.target.value;brokenV='';save();pickVoice();renderVoices();webSay('Hello, apple!')};
+  $('#s-vtest').onclick=()=>{const r=$('#s-vres');r.textContent='읽는 중…';const before=spokeOnce;spokeOnce=false;webSay('Hello, apple!');setTimeout(()=>{r.textContent=spokeOnce?`✅ 소리를 냈어요 (${lastV||'기기 기본 목소리'}). 안 들리면 무음 모드와 음량을 확인해 주세요.`:'⚠️ 기기가 소리를 내지 못했어요. 무음 모드·음량을 확인하고 다른 목소리를 골라 보세요.';spokeOnce=spokeOnce||before},2200)};
 }
 $('#s-reset').onclick=async()=>{if(await ask('정말 지울까요?','배운 단어, 경험치, 연속 학습 기록이 모두 사라져요.')){const keep={daily:S.daily,voice:S.voice,auto:S.auto,spell:S.spell};S=Object.assign(fresh(),keep);save();renderSet();toast('기록을 지웠어요')}};
 
@@ -669,7 +711,7 @@ function webDict(){const SR=window.SpeechRecognition||window.webkitSpeechRecogni
     rec.onstart=()=>{emit(st,{state:'listening'});res()};
     rec.onresult=e=>{const r=e.results[0];emit(fin,{text:[...r].map(a=>a.transcript).join(' / ')})};
     rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')rej({code:'not_granted'})};
-    rec.onend=()=>emit(st,{state:'idle',reason:'stopped'});rec.start()}catch(e){rej({code:'unavailable'})}})},
+    rec.onend=()=>{emit(st,{state:'idle',reason:'stopped'});try{rec.abort()}catch(e){}};rec.start()}catch(e){rej({code:'unavailable'})}})},
     stop(){try{rec&&rec.stop()}catch(e){}return Promise.resolve()},onFinal(f){fin.push(f)},onPartial(){},onState(f){st.push(f)}}}
 if(IS_APP){dict=webDict();if(dict)setupDict();if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});
   const warm=()=>{try{if(localStorage.getItem('voca10-fonts'))return}catch(e){}const css=document.querySelector('link[href*="fonts.googleapis"]').href;
