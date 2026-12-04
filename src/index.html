@@ -426,7 +426,33 @@ function webSay(text,slow,noVoice){
   // 목소리를 골랐는데 시작이 안 되면 기본 목소리로 한 번 더
   setTimeout(()=>{if(curU!==u||started||ss.speaking)return;if(!noVoice&&enVoice){ss.cancel();webSay(text,slow,true)}else soundHint()},1600);
 }
+// ---------- 녹음된 발음(설치형 앱) ----------
+// 설치형 앱(GitHub)에는 audio/<이름>.mp3 녹음 파일이 들어 있다. 기기 목소리보다 확실하게 소리가 난다.
+const AUDIO_OK=IS_APP;
+const audioName=w=>w.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_+|_+$/g,'');
+const SILENT='data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//NwwAAAAAAAAAAAAEluZm8AAAAPAAAABAAAAlgAenp6enp6enp6enp6enp6enp6enp6enp6pqampqampqampqampqampqampqampqamptPT09PT09PT09PT09PT09PT09PT09PT09P/////////////////////////////////AAAAAExhdmM2MC4zMQAAAAAAAAAAAAAAACQCcQAAAAAAAAJY+/rsqgAAAAAAAAAAAAAAAAD/80DEAAAAA0gAAAAATEFNRTMuMTAwVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsRbAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQMSkAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NCxKMAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV';
+const player=new Audio();player.preload='auto';player.setAttribute('playsinline','');player.setAttribute('webkit-playsinline','');
+const blobs=new Map(),loading=new Map();
+function audioURL(n){if(blobs.has(n))return Promise.resolve(blobs.get(n));if(!loading.has(n))loading.set(n,loadAudio(n).finally(()=>loading.delete(n)));return loading.get(n)}
+async function loadAudio(n){const r=await fetch('audio/'+n+'.mp3');if(!r.ok)throw new Error('no audio');const u=URL.createObjectURL(await r.blob());blobs.set(n,u);if(blobs.size>80){const [k,v]=blobs.entries().next().value;URL.revokeObjectURL(v);blobs.delete(k)}return u}
+function prefetchAudio(list){if(AUDIO_OK)list.forEach(i=>W[i]&&audioURL(audioName(W[i][0])).catch(()=>{}))}
+function playWord(text,slow){
+  const n=audioName(text);
+  const start=u=>{try{if(HAS_SS)speechSynthesis.cancel()}catch(e){}
+    player.pause();player.src=u;const r=slow?0.7:1;player.defaultPlaybackRate=r;player.playbackRate=r;try{player.preservesPitch=true;player.webkitPreservesPitch=true}catch(e){}
+    const pr=player.play();if(pr&&pr.then)pr.then(()=>{spokeOnce=true;lastV='녹음된 발음'}).catch(e=>{if(e&&e.name==='AbortError')return;webSay(text,slow)});else{spokeOnce=true;lastV='녹음된 발음'}};
+  if(blobs.has(n))start(blobs.get(n));else audioURL(n).then(start).catch(()=>webSay(text,slow));
+}
+function unlockAudio(){if(!AUDIO_OK||unlockAudio.done)return;unlockAudio.done=true;try{player.src=SILENT;const pr=player.play();if(pr&&pr.catch)pr.catch(e=>{if(e&&e.name==='NotAllowedError')unlockAudio.done=false})}catch(e){}}
+['touchend','pointerup','click','keydown'].forEach(ev=>addEventListener(ev,unlockAudio,true));
+async function downloadAllAudio(btn,out){
+  btn.disabled=true;let i=0,ok=0;const names=[...new Set(W.map(w=>audioName(w[0])))];
+  const worker=async()=>{while(i<names.length){const n=names[i++];try{const r=await fetch('audio/'+n+'.mp3');if(r.ok){await r.arrayBuffer();ok++}}catch(e){}out.textContent=`발음 파일 받는 중… ${ok} / ${names.length}`}};
+  await Promise.all([1,2,3,4,5,6].map(worker));
+  out.textContent=ok===names.length?`✅ 발음 ${ok}개를 모두 받았어요. 이제 인터넷 없이도 모든 단어 소리가 나요.`:`${ok} / ${names.length}개를 받았어요. 인터넷 연결을 확인하고 다시 눌러 주세요.`;btn.disabled=false;
+}
 async function say(text,slow){
+  if(AUDIO_OK&&/^[a-z][a-z' .-]*$/i.test(text)){playWord(text,slow);return}
   if(tts&&S.voice!=='browser'){try{await tts.speak(text,{language:'en',rate:slow?0.7:0.95});return}catch(e){if(e&&e.code==='not_granted'){tts=null;renderSet()}if(S.voice==='claude'&&e&&e.code!=='rate_limited')return}}
   webSay(text,slow);
 }
@@ -528,7 +554,7 @@ function levelTest(l){
   startQuiz(pick,'test',l);
 }
 // ---------- 학습(카드) ----------
-function startLearn(list,mode){cur={mode,list,i:0};view='learn';show('learn',true);drawCard()}
+function startLearn(list,mode){prefetchAudio(list);cur={mode,list,i:0};view='learn';show('learn',true);drawCard()}
 function drawCard(){
   const {list,i}=cur,w=W[list[i]];
   $('#l-bar').style.width=((i+1)/list.length*100)+'%';$('#l-cnt').textContent=`${i+1}/${list.length}`;
@@ -558,7 +584,7 @@ function buildQs(list,mode){
   if(S.spell&&(mode==='lesson'||mode==='retry'))shuffle(list).slice(0,Math.ceil(list.length/2)).forEach(ix=>qs.push({ix,t:'spell'}));
   return shuffle(qs);
 }
-function startQuiz(list,mode,lv){cur={mode,lv,list,qs:buildQs(list,mode),i:0,res:{}};view='quiz';show('quiz',true);drawQ()}
+function startQuiz(list,mode,lv){prefetchAudio(list);cur={mode,lv,list,qs:buildQs(list,mode),i:0,res:{}};view='quiz';show('quiz',true);drawQ()}
 function drawQ(){
   const q=cur.qs[cur.i],w=W[q.ix];cur.ans=null;cur.checked=false;cur.opts=null;cur.sp=null;
   const total=cur.qs.length;$('#q-bar').style.width=(cur.i/total*100)+'%';$('#q-cnt').textContent=`${Math.min(cur.i+1,total)}/${total}`;
@@ -688,19 +714,20 @@ function renderSet(){
   seg($('#s-auto'),[['1','켜기'],['0','끄기']],S.auto?'1':'0',v=>{S.auto=v==='1';save();renderSet()});
   seg($('#s-spell'),[['1','넣기'],['0','빼기']],S.spell!==false?'1':'0',v=>{S.spell=v==='1';save();renderSet()});
   renderVoices();
-  $('#s-vnote').textContent=tts?'자동: Claude 목소리를 먼저 쓰고, 안 될 때 기기 목소리로 읽어요.':'지금은 기기(브라우저) 목소리로 읽어요.';
+  $('#s-vnote').textContent=AUDIO_OK?'단어 발음은 앱에 들어 있는 녹음 파일로 들려줘요. 한 번 들은 단어는 인터넷 없이도 나와요.':tts?'자동: Claude 목소리를 먼저 쓰고, 안 될 때 기기 목소리로 읽어요.':'지금은 기기(브라우저) 목소리로 읽어요.';
   renderApp();saveNote();
 }
 function renderVoices(){
   const el=$('#s-wv');if(!el)return;
-  if(!HAS_SS){el.innerHTML='<p class="mute" style="font-size:14px;margin:0">이 기기(브라우저)는 소리 읽기를 지원하지 않아요. 아이폰·아이패드는 Safari, 안드로이드는 Chrome에서 열어 주세요.</p>';return}
+  if(!HAS_SS&&!AUDIO_OK){el.innerHTML='<p class="mute" style="font-size:14px;margin:0">이 기기(브라우저)는 소리 읽기를 지원하지 않아요. 아이폰·아이패드는 Safari, 안드로이드는 Chrome에서 열어 주세요.</p>';return}
   const opts=['<option value="">자동으로 고르기'+(enVoice&&!S.vname?' ('+esc(enVoice.name)+')':'')+'</option>'].concat(enVoices.map(v=>`<option value="${esc(v.name)}" ${S.vname===v.name?'selected':''}>${esc(v.name)} · ${esc(v.lang)}${v.localService===false?' (인터넷)':''}</option>`));
-  el.innerHTML=`<label style="display:grid;gap:6px;font-weight:700">기기 영어 목소리 <select id="s-vsel" style="min-height:48px;font:inherit;font-size:16px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)">${opts.join('')}</select></label>
-  <button class="btn sm ghost" id="s-vtest" style="margin-top:10px">🔊 소리 테스트 (Hello, apple!)</button>
+  el.innerHTML=(HAS_SS?'':'<!--')+`<label style="display:grid;gap:6px;font-weight:700">${AUDIO_OK?'녹음 파일이 없을 때 쓸 기기 목소리':'기기 영어 목소리'} <select id="s-vsel" style="min-height:48px;font:inherit;font-size:16px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)">${opts.join('')}</select></label>`+(HAS_SS?'':'-->')+`
+  <button class="btn sm ghost" id="s-vtest" style="margin-top:10px">🔊 소리 테스트 (${AUDIO_OK?'apple':'Hello, apple!'})</button>${AUDIO_OK?'<button class="btn sm ghost" id="s-dl" style="margin-top:10px">📥 모든 단어 발음 미리 받기 (약 15MB)</button>':''}
   <p class="mute" id="s-vres" style="font-size:14px;margin:8px 0 0">영어 목소리 ${enVoices.length}개를 찾았어요.${enVoices.length?'':' 목소리 목록이 늦게 뜨는 기기도 있어요. 잠시 후 다시 열어 보세요.'}</p>
   <p class="mute" style="font-size:13px;margin:6px 0 0">소리가 안 나면 ① 아이폰 옆 무음 스위치 끄기(주황색이 안 보이게) ② 음량 버튼 올리기 ③ 블루투스 이어폰 연결 확인 ④ 위에서 다른 목소리 고르기를 해 보세요.</p>`;
-  $('#s-vsel').onchange=e=>{S.vname=e.target.value;brokenV='';save();pickVoice();renderVoices();webSay('Hello, apple!')};
-  $('#s-vtest').onclick=()=>{const r=$('#s-vres');r.textContent='읽는 중…';const before=spokeOnce;spokeOnce=false;webSay('Hello, apple!');setTimeout(()=>{r.textContent=spokeOnce?`✅ 소리를 냈어요 (${lastV||'기기 기본 목소리'}). 안 들리면 무음 모드와 음량을 확인해 주세요.`:'⚠️ 기기가 소리를 내지 못했어요. 무음 모드·음량을 확인하고 다른 목소리를 골라 보세요.';spokeOnce=spokeOnce||before},2200)};
+  if($('#s-dl'))$('#s-dl').onclick=()=>downloadAllAudio($('#s-dl'),$('#s-vres'));
+  if($('#s-vsel'))$('#s-vsel').onchange=e=>{S.vname=e.target.value;brokenV='';save();pickVoice();renderVoices();webSay('Hello, apple!')};
+  $('#s-vtest').onclick=()=>{const r=$('#s-vres');r.textContent='읽는 중…';const before=spokeOnce;spokeOnce=false;if(AUDIO_OK)playWord('apple');else webSay('Hello, apple!');setTimeout(()=>{r.textContent=spokeOnce?`✅ 소리를 냈어요 (${lastV||'기기 기본 목소리'}). 안 들리면 무음 모드와 음량을 확인해 주세요.`:'⚠️ 기기가 소리를 내지 못했어요. 무음 모드·음량을 확인하고 다른 목소리를 골라 보세요.';spokeOnce=spokeOnce||before},2200)};
 }
 $('#s-reset').onclick=async()=>{if(await ask('정말 지울까요?','배운 단어, 경험치, 연속 학습 기록이 모두 사라져요.')){const keep={daily:S.daily,voice:S.voice,auto:S.auto,spell:S.spell};S=Object.assign(fresh(),keep);save();renderSet();toast('기록을 지웠어요')}};
 
